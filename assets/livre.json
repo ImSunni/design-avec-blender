@@ -1,0 +1,5931 @@
+{
+ "titre": "Le design avec Blender",
+ "auteurs": "César Balatier - Maximilien Wozniak - Kaoutar Sahnoun - Fatma Ben Hadj Slama - Emre Kara",
+ "cours": "SHS Design en commun · Axe 2",
+ "modeles": [
+  "loupe",
+  "partie1",
+  "partie2",
+  "partie3",
+  "partie4",
+  "portefeuille",
+  "disque_dur",
+  "donut",
+  "ecran_notifs",
+  "deux_ecrans",
+  "cle_usb",
+  "agenda",
+  "addons",
+  "tutos_micro",
+  "tiroir",
+  "carnet",
+  "clap",
+  "trophees",
+  "tirelire",
+  "etagere",
+  "livres",
+  "fig_cout",
+  "fig_youtube",
+  "fig_discord_membres",
+  "fig_discord_salons",
+  "fig_chaine",
+  "fig_parcours_waterson",
+  "fig_parcours_hugo",
+  "fig_contribution",
+  "fig_frise",
+  "fig_devfund",
+  "fig_dons",
+  "tab_entretiens",
+  "tab_logiciels",
+  "tab_modelisation",
+  "plan",
+  "fig_donut_etapes",
+  "fig_challenge",
+  "fig_texture_cc0",
+  "fig_tuto_hugo",
+  "fig_rcs",
+  "fig_elephants",
+  "fig_interface",
+  "miniatures"
+ ],
+ "pilotes": {
+  "loupe": [
+   {
+    "nom": "Flot_loupe",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.120+0.015*sin(frame/29)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.13472583889961243
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Loupe",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.35+0.25*sin(frame/40)",
+    "base": {
+     "loc": [
+      0.11999999731779099,
+      -0.11999999731779099,
+      0.30000001192092896
+     ],
+     "rot": [
+      0.9599310755729675,
+      -0.3141592741012573,
+      0.56036776304245
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "partie1": [
+   {
+    "nom": "Flot_partie1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.010*sin(frame/35)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.009098228998482227
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Chiffre_m",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/50)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.07000000029802322
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      0.17933902144432068
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "partie2": [
+   {
+    "nom": "Flot_partie2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.010*sin(frame/35)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.009098228998482227
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Chiffre.001_m",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/50)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.07000000029802322
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      0.17933902144432068
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "partie3": [
+   {
+    "nom": "Flot_partie3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.010*sin(frame/35)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.009098228998482227
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Chiffre.002_m",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/50)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.07000000029802322
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      0.17933902144432068
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "partie4": [
+   {
+    "nom": "Flot_partie4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.010*sin(frame/35)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.009098228998482227
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Chiffre.003_m",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/50)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.07000000029802322
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      0.17933902144432068
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "portefeuille": [
+   {
+    "nom": "Flot_portefeuille",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.160+0.015*sin(frame/29)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.17472583055496216
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite",
+    "chemin": "location",
+    "index": 0,
+    "expr": "0.05+0.09*sin(frame/19)",
+    "base": {
+     "loc": [
+      0.12744863331317902,
+      -0.10837700963020325,
+      0.583877444267273
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.25469115376472473
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite",
+    "chemin": "location",
+    "index": 1,
+    "expr": "-0.10+0.05*cos(frame/23)",
+    "base": {
+     "loc": [
+      0.12744863331317902,
+      -0.10837700963020325,
+      0.583877444267273
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.25469115376472473
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.58+0.06*sin(frame/13)",
+    "base": {
+     "loc": [
+      0.12744863331317902,
+      -0.10837700963020325,
+      0.583877444267273
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.25469115376472473
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.5*cos(frame/19)",
+    "base": {
+     "loc": [
+      0.12744863331317902,
+      -0.10837700963020325,
+      0.583877444267273
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.25469115376472473
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite_aile_d",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "0.9*sin(frame*1.3)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.8879648447036743,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite_aile_g",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "-0.9*sin(frame*1.3)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      -0.8879648447036743,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "disque_dur": [
+   {
+    "nom": "Flot_disque_dur",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.300+0.012*sin(frame/31)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.31153106689453125
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "materiau": "Voyant",
+    "chemin": "emission",
+    "index": 0,
+    "expr": "4+4*(sin(frame/2.5)>0.3)"
+   }
+  ],
+  "donut": [
+   {
+    "nom": "Flot_donut",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.100+0.012*sin(frame/33)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.11123635619878769
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "ecran_notifs": [
+   {
+    "nom": "Flot_ecran_notifs",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Notif_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.02*sin(frame/9+0)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      -0.019286341965198517
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Notif_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.075+0.02*sin(frame/9+1)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.06012395769357681
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Notif_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.150+0.02*sin(frame/9+2)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.15321122109889984
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Notif_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.225+0.02*sin(frame/9+3)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.24334610998630524
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "deux_ecrans": [
+   {
+    "nom": "Flot_deux_ecrans",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Cube_orange",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "frame/30",
+    "base": {
+     "loc": [
+      0.029999999329447746,
+      -0.07000000029802322,
+      -0.009999999776482582
+     ],
+     "rot": [
+      0.6000000238418579,
+      0.0,
+      1.3333333730697632
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "cle_usb": [
+   {
+    "nom": "Flot_cle_usb",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.280+0.020*sin(frame/27)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.2999202609062195
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Cle",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "0.3*sin(frame/37)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      1.2217304706573486,
+      0.2647400498390198,
+      -0.4363323152065277
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "agenda": [
+   {
+    "nom": "Flot_agenda",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.080+0.010*sin(frame/35)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.08909823000431061
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "-0.35+0.2*sin(frame/45)",
+    "base": {
+     "loc": [
+      0.3799999952316284,
+      -0.11999999731779099,
+      0.12999999523162842
+     ],
+     "rot": [
+      1.3089969158172607,
+      0.0,
+      -0.1947256177663803
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "addons": [
+   {
+    "nom": "Flot_addons",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Couvercle_charniere",
+    "chemin": "rotation_euler",
+    "index": 0,
+    "expr": "-1.15+0.15*sin(frame/20)",
+    "base": {
+     "loc": [
+      0.0,
+      0.10999999940395355,
+      0.11999999731779099
+     ],
+     "rot": [
+      -1.0136053562164307,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.12+0.03*abs(sin(frame/15+0))",
+    "base": {
+     "loc": [
+      -0.09000000357627869,
+      0.0,
+      0.13371817767620087
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.12+0.03*abs(sin(frame/15+1))",
+    "base": {
+     "loc": [
+      -0.04500000178813934,
+      0.0,
+      0.1350383162498474
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.12+0.03*abs(sin(frame/15+2))",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.14996865391731262
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.12+0.03*abs(sin(frame/15+3))",
+    "base": {
+     "loc": [
+      0.04500000178813934,
+      0.0,
+      0.13734593987464905
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.12+0.03*abs(sin(frame/15+4))",
+    "base": {
+     "loc": [
+      0.09000000357627869,
+      0.0,
+      0.13122454285621643
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "tutos_micro": [
+   {
+    "nom": "Flot_tutos_micro",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "tiroir": [
+   {
+    "nom": "Flot_tiroir",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Tiroir",
+    "chemin": "location",
+    "index": 1,
+    "expr": "-0.30-0.03*sin(frame/25)",
+    "base": {
+     "loc": [
+      0.0,
+      -0.32998719811439514,
+      0.029999999329447746
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "carnet": [
+   {
+    "nom": "Flot_carnet",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.060+0.010*sin(frame/35)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.06909822672605515
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Crayon",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.6+0.1*sin(frame/12)",
+    "base": {
+     "loc": [
+      0.30000001192092896,
+      -0.2199999988079071,
+      0.10000000149011612
+     ],
+     "rot": [
+      0.0,
+      1.3962633609771729,
+      0.58094322681427
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "clap": [
+   {
+    "nom": "Flot_clap",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.220+0.015*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.23457907140254974
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Charniere",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "0",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.30000001192092896,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.12628322839736938
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Charniere",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.45*max(0,sin(frame/14))",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.30000001192092896,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.12628322839736938
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "trophees": [
+   {
+    "nom": "Flot_trophees",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etoile.001",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "frame/40",
+    "base": {
+     "loc": [
+      0.0,
+      0.017500000074505806,
+      0.44999998807907104
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      1.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "tirelire": [
+   {
+    "nom": "Flot_tirelire",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_chute",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.20+0.45*(1-((frame%48)/48))",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.2750000059604645
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "etagere": [
+   {
+    "nom": "Flot_etagere",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "livres": [
+   {
+    "nom": "Flot_livres",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_cout": [
+   {
+    "nom": "Flot_fig_cout",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Barre_0",
+    "chemin": "scale",
+    "index": 2,
+    "expr": "1+0.02*sin(frame/20+0)",
+    "base": {
+     "loc": [
+      -0.4399999976158142,
+      0.05000000074505806,
+      0.38999998569488525
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0181859731674194
+     ]
+    }
+   },
+   {
+    "nom": "Barre_1",
+    "chemin": "scale",
+    "index": 2,
+    "expr": "1+0.02*sin(frame/20+1)",
+    "base": {
+     "loc": [
+      -0.2199999988079071,
+      0.05000000074505806,
+      0.2646442651748657
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0028223991394043
+     ]
+    }
+   },
+   {
+    "nom": "Barre_2",
+    "chemin": "scale",
+    "index": 2,
+    "expr": "1+0.02*sin(frame/20+2)",
+    "base": {
+     "loc": [
+      0.0,
+      0.05000000074505806,
+      0.2568493187427521
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      0.9848639369010925
+     ]
+    }
+   },
+   {
+    "nom": "Barre_3",
+    "chemin": "scale",
+    "index": 2,
+    "expr": "1+0.02*sin(frame/20+3)",
+    "base": {
+     "loc": [
+      0.2199999988079071,
+      0.05000000074505806,
+      0.07756517827510834
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      0.9808214902877808
+     ]
+    }
+   },
+   {
+    "nom": "Barre_4",
+    "chemin": "scale",
+    "index": 2,
+    "expr": "1+0.02*sin(frame/20+4)",
+    "base": {
+     "loc": [
+      0.4399999976158142,
+      0.05000000074505806,
+      0.03200000151991844
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      0.9944117069244385
+     ]
+    }
+   }
+  ],
+  "fig_youtube": [
+   {
+    "nom": "Flot_fig_youtube",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.050+0.010*sin(frame/33)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.059363625943660736
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_discord_membres": [
+   {
+    "nom": "Flot_fig_discord_membres",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_discord_salons": [
+   {
+    "nom": "Flot_fig_discord_salons",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Salon_0",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/30+0.00)",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.05000000074505806,
+      0.800000011920929
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.24298447370529175
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Salon_1",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/30+0.70)",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.05000000074505806,
+      0.6899999976158142
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.22373083233833313
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Salon_2",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/30+1.40)",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.05000000074505806,
+      0.5799999833106995
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0992530807852745
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Salon_3",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/30+2.10)",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.05000000074505806,
+      0.4699999988079071
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.07190494984388351
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Salon_4",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/30+2.80)",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.05000000074505806,
+      0.36000001430511475
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.20924495160579681
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Salon_5",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/30+3.50)",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.05000000074505806,
+      0.25
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.248173788189888
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Salon_6",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/30+4.20)",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.05000000074505806,
+      0.14000000059604645
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.17038260400295258
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_chaine": [
+   {
+    "nom": "Flot_fig_chaine",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etape_Théo_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.420+0.012*sin(frame/12-0)",
+    "base": {
+     "loc": [
+      -0.47999998927116394,
+      0.25,
+      0.4177131950855255
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etape_Théo_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.420+0.012*sin(frame/12-1)",
+    "base": {
+     "loc": [
+      -0.23999999463558197,
+      0.25,
+      0.4286770224571228
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etape_Théo_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.420+0.012*sin(frame/12-2)",
+    "base": {
+     "loc": [
+      0.0,
+      0.25,
+      0.43166324496269226
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etape_Théo_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.420+0.012*sin(frame/12-3)",
+    "base": {
+     "loc": [
+      0.23999999463558197,
+      0.25,
+      0.42392632365226746
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etape_Théo_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.420+0.012*sin(frame/12-4)",
+    "base": {
+     "loc": [
+      0.47999998927116394,
+      0.25,
+      0.41257956624031067
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etape_Corentin_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.100+0.012*sin(frame/12-0)",
+    "base": {
+     "loc": [
+      -0.47999998927116394,
+      -0.15000000596046448,
+      0.09771318733692169
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etape_Corentin_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.100+0.012*sin(frame/12-1)",
+    "base": {
+     "loc": [
+      -0.23999999463558197,
+      -0.15000000596046448,
+      0.10867702960968018
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etape_Corentin_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.100+0.012*sin(frame/12-2)",
+    "base": {
+     "loc": [
+      0.0,
+      -0.15000000596046448,
+      0.11166325211524963
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etape_Corentin_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.100+0.012*sin(frame/12-3)",
+    "base": {
+     "loc": [
+      0.23999999463558197,
+      -0.15000000596046448,
+      0.10392633825540543
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etape_Corentin_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.100+0.012*sin(frame/12-4)",
+    "base": {
+     "loc": [
+      0.47999998927116394,
+      -0.15000000596046448,
+      0.09257956594228745
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_parcours_waterson": [
+   {
+    "nom": "Flot_fig_parcours_waterson",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Drapeau_0",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.15*sin(frame/18+0)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.20000000298023224
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.11928300559520721
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Drapeau_1",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.15*sin(frame/18+1)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.3799999952316284
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.012081335298717022
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Drapeau_2",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.15*sin(frame/18+2)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.20000000298023224
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.13233815133571625
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Drapeau_3",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.15*sin(frame/18+3)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.3799999952316284
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.13092388212680817
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Drapeau_4",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.15*sin(frame/18+4)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.20000000298023224
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.009138799272477627
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_parcours_hugo": [
+   {
+    "nom": "Flot_fig_parcours_hugo",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Drapeau_0.001",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.15*sin(frame/18+0)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.20000000298023224
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.11928300559520721
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Drapeau_1.001",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.15*sin(frame/18+1)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.3799999952316284
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.012081335298717022
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Drapeau_2.001",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.15*sin(frame/18+2)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.20000000298023224
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.13233815133571625
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Drapeau_3.001",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.15*sin(frame/18+3)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.3799999952316284
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.13092388212680817
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Drapeau_4.001",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.15*sin(frame/18+4)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.20000000298023224
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.009138799272477627
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_contribution": [
+   {
+    "nom": "Flot_fig_contribution",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Personne_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.01*sin(frame/14+0)",
+    "base": {
+     "loc": [
+      -0.12411848455667496,
+      0.3366009593009949,
+      0.002806294010952115
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Personne_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.01*sin(frame/14+1)",
+    "base": {
+     "loc": [
+      -0.4199579060077667,
+      0.05424763634800911,
+      -0.00656032795086503
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Personne_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.01*sin(frame/14+2)",
+    "base": {
+     "loc": [
+      -0.1354297697544098,
+      -0.23397576808929443,
+      -0.009895414113998413
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Personne_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.01*sin(frame/14+3)",
+    "base": {
+     "loc": [
+      0.3362576961517334,
+      -0.12975430488586426,
+      -0.0041327024810016155
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Personne_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.01*sin(frame/14+4)",
+    "base": {
+     "loc": [
+      0.3432484567165375,
+      0.2228814959526062,
+      0.0054295966401696205
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_frise": [
+   {
+    "nom": "Flot_fig_frise",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_0",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.12*sin(frame/20+0)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.2199999988079071
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.10911568999290466
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_1",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.12*sin(frame/20+1)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.4399999976158142
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.01693440042436123
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_2",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.12*sin(frame/20+2)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.2199999988079071
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.09081629663705826
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_3",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.12*sin(frame/20+3)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.4399999976158142
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.11507090926170349
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_4",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.12*sin(frame/20+4)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.2199999988079071
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.0335298590362072
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_5",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.12*sin(frame/20+5)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.4399999976158142
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.07883839309215546
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_6",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.12*sin(frame/20+6)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.2199999988079071
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.11872299015522003
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_devfund": [
+   {
+    "nom": "Flot_fig_devfund",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_dons": [
+   {
+    "nom": "Flot_fig_dons",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Grosse_piece_0",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "-0.3+0.4*sin(frame/25+0)",
+    "base": {
+     "loc": [
+      0.2800000011920929,
+      0.0,
+      0.11999999731779099
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      0.09982944279909134
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Grosse_piece_1",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "-0.3+0.4*sin(frame/25+1)",
+    "base": {
+     "loc": [
+      0.2800000011920929,
+      0.05000000074505806,
+      0.36000001430511475
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      -0.09379944950342178
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Grosse_piece_2",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "-0.3+0.4*sin(frame/25+2)",
+    "base": {
+     "loc": [
+      0.2800000011920929,
+      0.10000000149011612,
+      0.6000000238418579
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      -0.4770081639289856
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "tab_entretiens": [
+   {
+    "nom": "Flot_tab_entretiens",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_0.001",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.390+0.01*sin(frame/16+0)",
+    "base": {
+     "loc": [
+      -0.3799999952316284,
+      0.2199999988079071,
+      0.3959847092628479
+     ],
+     "rot": [
+      -0.10471975803375244,
+      0.0,
+      0.20943951606750488
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_1.001",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.390+0.01*sin(frame/16+1)",
+    "base": {
+     "loc": [
+      0.0,
+      0.2199999988079071,
+      0.38649216294288635
+     ],
+     "rot": [
+      -0.10471975803375244,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_2.001",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.390+0.01*sin(frame/16+2)",
+    "base": {
+     "loc": [
+      0.3799999952316284,
+      0.2199999988079071,
+      0.38022470474243164
+     ],
+     "rot": [
+      -0.10471975803375244,
+      0.0,
+      -0.20943951606750488
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_3.001",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.250+0.01*sin(frame/16+3)",
+    "base": {
+     "loc": [
+      -0.3799999952316284,
+      -0.10000000149011612,
+      0.242944598197937
+     ],
+     "rot": [
+      -0.10471975803375244,
+      0.0,
+      0.20943951606750488
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_4.001",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.250+0.01*sin(frame/16+4)",
+    "base": {
+     "loc": [
+      0.0,
+      -0.10000000149011612,
+      0.2521511912345886
+     ],
+     "rot": [
+      -0.10471975803375244,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Carte_5.001",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.250+0.01*sin(frame/16+5)",
+    "base": {
+     "loc": [
+      0.3799999952316284,
+      -0.10000000149011612,
+      0.2593800127506256
+     ],
+     "rot": [
+      -0.10471975803375244,
+      0.0,
+      -0.20943951606750488
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "tab_logiciels": [
+   {
+    "nom": "Flot_tab_logiciels",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Fiche_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.490+0.008*sin(frame/17+0)",
+    "base": {
+     "loc": [
+      -0.47999998927116394,
+      0.07999999821186066,
+      0.4956752359867096
+     ],
+     "rot": [
+      -0.13962633907794952,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Fiche_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.350+0.008*sin(frame/17+1)",
+    "base": {
+     "loc": [
+      -0.23999999463558197,
+      0.07999999821186066,
+      0.3483217656612396
+     ],
+     "rot": [
+      -0.13962633907794952,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Fiche_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.350+0.008*sin(frame/17+2)",
+    "base": {
+     "loc": [
+      0.0,
+      0.07999999821186066,
+      0.34251126646995544
+     ],
+     "rot": [
+      -0.13962633907794952,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Fiche_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.350+0.008*sin(frame/17+3)",
+    "base": {
+     "loc": [
+      0.23999999463558197,
+      0.07999999821186066,
+      0.34358587861061096
+     ],
+     "rot": [
+      -0.13962633907794952,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Fiche_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.350+0.008*sin(frame/17+4)",
+    "base": {
+     "loc": [
+      0.47999998927116394,
+      0.07999999821186066,
+      0.3505575954914093
+     ],
+     "rot": [
+      -0.13962633907794952,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "tab_modelisation": [
+   {
+    "nom": "Flot_tab_modelisation",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_0_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-0-0)",
+    "base": {
+     "loc": [
+      -0.3700000047683716,
+      0.23999999463558197,
+      0.0014591850340366364
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_0_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-0-1)",
+    "base": {
+     "loc": [
+      -0.16500000655651093,
+      0.23999999463558197,
+      0.006846719887107611
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_0_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-0-2)",
+    "base": {
+     "loc": [
+      0.03999999910593033,
+      0.23999999463558197,
+      0.011455784551799297
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_0_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-0-3)",
+    "base": {
+     "loc": [
+      0.24500000476837158,
+      0.23999999463558197,
+      0.011048825457692146
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_0_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-0-4)",
+    "base": {
+     "loc": [
+      0.44999998807907104,
+      0.23999999463558197,
+      0.006000000052154064
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_1_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-1-0)",
+    "base": {
+     "loc": [
+      -0.3700000047683716,
+      0.125,
+      0.006846719887107611
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_1_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-1-1)",
+    "base": {
+     "loc": [
+      -0.16500000655651093,
+      0.125,
+      0.011455784551799297
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_1_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-1-2)",
+    "base": {
+     "loc": [
+      0.03999999910593033,
+      0.125,
+      0.011048825457692146
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_1_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-1-3)",
+    "base": {
+     "loc": [
+      0.24500000476837158,
+      0.125,
+      0.006000000052154064
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_1_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-1-4)",
+    "base": {
+     "loc": [
+      0.44999998807907104,
+      0.125,
+      0.0009511740645393729
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_2_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-2-0)",
+    "base": {
+     "loc": [
+      -0.3700000047683716,
+      0.009999999776482582,
+      0.011455784551799297
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_2_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-2-1)",
+    "base": {
+     "loc": [
+      -0.16500000655651093,
+      0.009999999776482582,
+      0.011048825457692146
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_2_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-2-2)",
+    "base": {
+     "loc": [
+      0.03999999910593033,
+      0.009999999776482582,
+      0.006000000052154064
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_2_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-2-3)",
+    "base": {
+     "loc": [
+      0.24500000476837158,
+      0.009999999776482582,
+      0.0009511740645393729
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_2_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-2-4)",
+    "base": {
+     "loc": [
+      0.44999998807907104,
+      0.009999999776482582,
+      0.0005442154360935092
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_3_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-3-0)",
+    "base": {
+     "loc": [
+      -0.3700000047683716,
+      -0.10499999672174454,
+      0.011048825457692146
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_3_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-3-1)",
+    "base": {
+     "loc": [
+      -0.16500000655651093,
+      -0.10499999672174454,
+      0.006000000052154064
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_3_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-3-2)",
+    "base": {
+     "loc": [
+      0.03999999910593033,
+      -0.10499999672174454,
+      0.0009511740645393729
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_3_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-3-3)",
+    "base": {
+     "loc": [
+      0.24500000476837158,
+      -0.10499999672174454,
+      0.0005442154360935092
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_3_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-3-4)",
+    "base": {
+     "loc": [
+      0.44999998807907104,
+      -0.10499999672174454,
+      0.00515327975153923
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_4_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-4-0)",
+    "base": {
+     "loc": [
+      -0.3700000047683716,
+      -0.2199999988079071,
+      0.006000000052154064
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_4_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-4-1)",
+    "base": {
+     "loc": [
+      -0.16500000655651093,
+      -0.2199999988079071,
+      0.0009511740645393729
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_4_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-4-2)",
+    "base": {
+     "loc": [
+      0.03999999910593033,
+      -0.2199999988079071,
+      0.0005442154360935092
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_4_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-4-3)",
+    "base": {
+     "loc": [
+      0.24500000476837158,
+      -0.2199999988079071,
+      0.00515327975153923
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_4_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-4-4)",
+    "base": {
+     "loc": [
+      0.44999998807907104,
+      -0.2199999988079071,
+      0.010540815070271492
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_5_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-5-0)",
+    "base": {
+     "loc": [
+      -0.3700000047683716,
+      -0.33500000834465027,
+      0.0009511740645393729
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_5_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-5-1)",
+    "base": {
+     "loc": [
+      -0.16500000655651093,
+      -0.33500000834465027,
+      0.0005442154360935092
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_5_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-5-2)",
+    "base": {
+     "loc": [
+      0.03999999910593033,
+      -0.33500000834465027,
+      0.00515327975153923
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_5_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-5-3)",
+    "base": {
+     "loc": [
+      0.24500000476837158,
+      -0.33500000834465027,
+      0.010540815070271492
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Case_5_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.006+0.006*sin(frame/10-5-4)",
+    "base": {
+     "loc": [
+      0.44999998807907104,
+      -0.33500000834465027,
+      0.011753546074032784
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "plan": [
+   {
+    "nom": "Flot_plan",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Marcheur",
+    "chemin": "location",
+    "index": 0,
+    "expr": "-0.40+0.27*(((frame/40)%4)//1)",
+    "base": {
+     "loc": [
+      -0.12999999523162842,
+      0.0,
+      0.20000000298023224
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Marcheur",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.08+0.12*(((frame/40)%4)//1)",
+    "base": {
+     "loc": [
+      -0.12999999523162842,
+      0.0,
+      0.20000000298023224
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_donut_etapes": [
+   {
+    "nom": "Flot_fig_donut_etapes",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Donut_0",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "frame/45+0",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.08500000089406967
+     ],
+     "rot": [
+      0.48869219422340393,
+      0.0,
+      0.8888888955116272
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Donut_1",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "frame/45+1",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.08500000089406967
+     ],
+     "rot": [
+      0.48869219422340393,
+      0.0,
+      1.8888888359069824
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Donut_2",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "frame/45+2",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.08500000089406967
+     ],
+     "rot": [
+      0.48869219422340393,
+      0.0,
+      2.8888888359069824
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Lampe_2",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "0.12*sin(frame/20+2)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.25
+     ],
+     "rot": [
+      0.0,
+      -0.09081629663705826,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Donut_3",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "frame/45+3",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.08500000089406967
+     ],
+     "rot": [
+      0.48869219422340393,
+      0.0,
+      3.8888888359069824
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Lampe_3",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "0.12*sin(frame/20+3)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.25
+     ],
+     "rot": [
+      0.0,
+      -0.11507090926170349,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_challenge": [
+   {
+    "nom": "Flot_fig_challenge",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Monstre_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.020+0.05*abs(sin(frame/9+0))",
+    "base": {
+     "loc": [
+      -0.2800000011920929,
+      -0.1599999964237213,
+      0.06821585446596146
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Monstre_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.020+0.05*abs(sin(frame/9+1))",
+    "base": {
+     "loc": [
+      0.0,
+      -0.1599999964237213,
+      0.05719010531902313
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Monstre_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.020+0.05*abs(sin(frame/9+2))",
+    "base": {
+     "loc": [
+      0.2800000011920929,
+      -0.1599999964237213,
+      0.028028056025505066
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_texture_cc0": [
+   {
+    "nom": "Flot_fig_texture_cc0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Echantillon",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.25*sin(frame/40)",
+    "base": {
+     "loc": [
+      -0.1599999964237213,
+      0.05999999865889549,
+      0.3400000035762787
+     ],
+     "rot": [
+      1.0821040868759155,
+      0.0,
+      0.21036772429943085
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Medaille",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.5*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.3400000035762787,
+      -0.019999999552965164,
+      0.23999999463558197
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.4859689474105835
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_tuto_hugo": [
+   {
+    "nom": "Flot_fig_tuto_hugo",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Avancement",
+    "chemin": "scale",
+    "index": 0,
+    "expr": "0.05+0.95*((frame/300)%1)",
+    "base": {
+     "loc": [
+      -0.4000000059604645,
+      -0.019999999552965164,
+      -0.23499999940395355
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      0.17666666209697723,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Maison",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.6*sin(frame/50)",
+    "base": {
+     "loc": [
+      0.0,
+      -0.11999999731779099,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.4304136633872986
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_rcs": [
+   {
+    "nom": "Flot_fig_rcs",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Couvercle.001",
+    "chemin": "rotation_euler",
+    "index": 0,
+    "expr": "-0.15-0.1*sin(frame/20)",
+    "base": {
+     "loc": [
+      0.0,
+      0.10999999940395355,
+      0.18000000715255737
+     ],
+     "rot": [
+      -0.2409297376871109,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Idee",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.30+0.012*sin(frame/16)",
+    "base": {
+     "loc": [
+      0.0,
+      0.05999999865889549,
+      0.30718162655830383
+     ],
+     "rot": [
+      -0.10471975803375244,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Vote",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.58+0.03*abs(sin(frame/8))",
+    "base": {
+     "loc": [
+      0.0,
+      0.029999999329447746,
+      0.6087677478790283
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "materiau": "Filament",
+    "chemin": "emission",
+    "index": 0,
+    "expr": "5+4*sin(frame/10)"
+   }
+  ],
+  "fig_elephants": [
+   {
+    "nom": "Flot_fig_elephants",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Elephant",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.008*abs(sin(frame/8))",
+    "base": {
+     "loc": [
+      -0.05000000074505806,
+      -0.05999999865889549,
+      0.007671394385397434
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Oreille_-1.001",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "-1*0.3*sin(frame/12)",
+    "base": {
+     "loc": [
+      -0.019999999552965164,
+      -0.09000000357627869,
+      0.009999999776482582
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      0.05717038735747337
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Oreille_1.001",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "1*0.3*sin(frame/12)",
+    "base": {
+     "loc": [
+      -0.019999999552965164,
+      0.09000000357627869,
+      0.009999999776482582
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      -0.05717038735747337
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Trompe",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "0.5+0.25*sin(frame/14)",
+    "base": {
+     "loc": [
+      0.07000000029802322,
+      0.0,
+      -0.029999999329447746
+     ],
+     "rot": [
+      0.0,
+      0.5701573491096497,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Engrenage_1",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "frame/20",
+    "base": {
+     "loc": [
+      -0.05999999865889549,
+      -0.10499999672174454,
+      0.23999999463558197
+     ],
+     "rot": [
+      1.5707963705062866,
+      2.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Engrenage_2",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "-frame/13",
+    "base": {
+     "loc": [
+      0.03999999910593033,
+      -0.10499999672174454,
+      0.17000000178813934
+     ],
+     "rot": [
+      1.5707963705062866,
+      -3.076923131942749,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "fig_interface": [
+   {
+    "nom": "Flot_fig_interface",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Cube_280",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "frame/30",
+    "base": {
+     "loc": [
+      -0.029999999329447746,
+      -0.07000000029802322,
+      -0.009999999776482582
+     ],
+     "rot": [
+      0.6000000238418579,
+      0.0,
+      1.3333333730697632
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Fleche",
+    "chemin": "location",
+    "index": 0,
+    "expr": "0.015*sin(frame/8)",
+    "base": {
+     "loc": [
+      -0.014383863657712936,
+      -0.05000000074505806,
+      0.36000001430511475
+     ],
+     "rot": [
+      0.0,
+      1.5707963705062866,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  ],
+  "miniatures": [
+   {
+    "nom": "Flot_miniatures",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Plateau_tournant",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "frame/120",
+    "base": {
+     "loc": [
+      0.0,
+      0.05000000074505806,
+      0.029999999329447746
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.3333333432674408
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Flot_portefeuille",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.160+0.015*sin(frame/29)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.17472583055496216
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite",
+    "chemin": "location",
+    "index": 0,
+    "expr": "0.05+0.09*sin(frame/19)",
+    "base": {
+     "loc": [
+      0.12744863331317902,
+      -0.10837700963020325,
+      0.583877444267273
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.25469115376472473
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite",
+    "chemin": "location",
+    "index": 1,
+    "expr": "-0.10+0.05*cos(frame/23)",
+    "base": {
+     "loc": [
+      0.12744863331317902,
+      -0.10837700963020325,
+      0.583877444267273
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.25469115376472473
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.58+0.06*sin(frame/13)",
+    "base": {
+     "loc": [
+      0.12744863331317902,
+      -0.10837700963020325,
+      0.583877444267273
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.25469115376472473
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.5*cos(frame/19)",
+    "base": {
+     "loc": [
+      0.12744863331317902,
+      -0.10837700963020325,
+      0.583877444267273
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -0.25469115376472473
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite_aile_d",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "0.9*sin(frame*1.3)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.8879648447036743,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Mite_aile_g",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "-0.9*sin(frame*1.3)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      -0.8879648447036743,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Flot_disque_dur",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.300+0.012*sin(frame/31)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.31153106689453125
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Flot_donut",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.100+0.012*sin(frame/33)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.11123635619878769
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Flot_deux_ecrans",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Cube_orange",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "frame/30",
+    "base": {
+     "loc": [
+      0.029999999329447746,
+      -0.07000000029802322,
+      -0.009999999776482582
+     ],
+     "rot": [
+      0.6000000238418579,
+      0.0,
+      1.3333333730697632
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Flot_addons",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Couvercle_charniere",
+    "chemin": "rotation_euler",
+    "index": 0,
+    "expr": "-1.15+0.15*sin(frame/20)",
+    "base": {
+     "loc": [
+      0.0,
+      0.10999999940395355,
+      0.11999999731779099
+     ],
+     "rot": [
+      -1.0136053562164307,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_0",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.12+0.03*abs(sin(frame/15+0))",
+    "base": {
+     "loc": [
+      -0.09000000357627869,
+      0.0,
+      0.13371817767620087
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_1",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.12+0.03*abs(sin(frame/15+1))",
+    "base": {
+     "loc": [
+      -0.04500000178813934,
+      0.0,
+      0.1350383162498474
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_2",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.12+0.03*abs(sin(frame/15+2))",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.14996865391731262
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_3",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.12+0.03*abs(sin(frame/15+3))",
+    "base": {
+     "loc": [
+      0.04500000178813934,
+      0.0,
+      0.13734593987464905
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_4",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.12+0.03*abs(sin(frame/15+4))",
+    "base": {
+     "loc": [
+      0.09000000357627869,
+      0.0,
+      0.13122454285621643
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Flot_clap",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.220+0.015*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.23457907140254974
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Charniere",
+    "chemin": "rotation_euler",
+    "index": 1,
+    "expr": "0",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.30000001192092896,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.12628322839736938
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Charniere",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "0.45*max(0,sin(frame/14))",
+    "base": {
+     "loc": [
+      -0.3100000023841858,
+      0.30000001192092896,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.12628322839736938
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Flot_trophees",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Etoile.001",
+    "chemin": "rotation_euler",
+    "index": 2,
+    "expr": "frame/40",
+    "base": {
+     "loc": [
+      0.0,
+      0.017500000074505806,
+      0.44999998807907104
+     ],
+     "rot": [
+      1.5707963705062866,
+      0.0,
+      1.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Flot_tirelire",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.000+0.000*sin(frame/30)",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "nom": "Piece_chute",
+    "chemin": "location",
+    "index": 2,
+    "expr": "0.20+0.45*(1-((frame%48)/48))",
+    "base": {
+     "loc": [
+      0.0,
+      0.0,
+      0.2750000059604645
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "echelle": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "materiau": "Voyant",
+    "chemin": "emission",
+    "index": 0,
+    "expr": "4+4*(sin(frame/2.5)>0.3)"
+   }
+  ]
+ },
+ "doubles_pages": [
+  {
+   "index": 0,
+   "unit": 0,
+   "kind": "intro",
+   "num": "",
+   "title": "Introduction",
+   "head": "Introduction",
+   "first": true,
+   "left": "pages/p002.webp",
+   "right": "pages/p003.webp",
+   "obj": "loupe",
+   "kicker": "Objet",
+   "cap_t": "Une enquête",
+   "cap": "Six entretiens avec des créateurs, pour comprendre comment ils conçoivent avec Blender.",
+   "html": "<em>Enquête menée par César, Emre, Kaoutar, Maximilien et Fatma, dans le cadre du cours « Design en commun » d’Anthony Ferretti, CY École de design, 2026.</em><br>    Pour un designer, l’outil n’est pas un simple support technique. Il conditionne ce que l’on peut concevoir, la manière dont on organise un projet, les personnes avec qui l’on peut travailler et ce que deviennent les fichiers une fois le projet terminé. Choisir un logiciel, c’est donc déjà prendre une décision de conception.<br>    Or, dans les métiers que nous avons étudiés, les outils de création sont très souvent des logiciels propriétaires vendus sur abonnement. Depuis mai 2013, Adobe ne vend plus ses logiciels qu’en location mensuelle, après avoir mis fin à la Creative Suite et à ses licences perpétuelles (MacGeneration, 2013). En 3D, une licence annuelle de Maya coûte 2 263 € en Europe (Autodesk, 2026). Face à ces outils, les alternatives libres, c’est-à-dire des logiciels que chacun peut utiliser, étudier, modifier et redistribuer, sont souvent perçues comme des solutions « gratuites, mais moins abouties ».<br>    Cette situation pose au designer deux questions. La première est celle du coût : peut-on se permettre une licence pour apprendre, pour se lancer, pour travailler en indépendant ? La seconde est celle de la dépendance : un abonnement à renouveler pour continuer à travailler, des fichiers dont l’ouverture et la conservation passent par un éditeur, des formats dont le designer ne maîtrise pas l’évolution. Cette seconde question touche directement la pratique du design. Un designer qui ne peut plus ouvrir ses fichiers ne peut plus reprendre un projet, le modifier, l’archiver ni le transmettre.<br><br><h3>Pourquoi Blender</h3><br>Notre axe portait au départ sur le design avec les logiciels libres en général. En cherchant des créateurs à interroger, un nom revenait sans cesse : Blender, le logiciel libre de création 3D. Nous avons eu du mal à trouver des designers travaillant sur d’autres logiciels libres, alors que les utilisateurs de Blender étaient partout. Plutôt que de subir ce constat, nous avons décidé d’en faire notre sujet.<br>    Blender est un cas qui mérite d’être analysé : c’est aujourd’hui l’un des logiciels de 3D les plus utilisés, et il est libre. Il contredit, en apparence, l’idée que le libre"
+  },
+  {
+   "index": 1,
+   "unit": 0,
+   "kind": "intro",
+   "num": "",
+   "title": "Introduction",
+   "head": "Introduction",
+   "first": false,
+   "left": "pages/p004.webp",
+   "right": "pages/p005.webp",
+   "obj": "loupe",
+   "kicker": "Objet",
+   "cap_t": "Une enquête (suite)",
+   "cap": "Six entretiens avec des créateurs, pour comprendre comment ils conçoivent avec Blender.",
+   "html": "serait réservé à ceux qui n’ont pas les moyens de s’offrir mieux. Nous sommes partis avec nos propres a priori : nous pensions que les créateurs l’adoptaient d’abord parce qu’il est gratuit, et qu’ils le quittaient dès qu’ils devenaient professionnels. Étudier Blender, c’était donc vérifier ces idées reçues, mais aussi comprendre comment un logiciel libre peut changer la façon d’apprendre, de travailler et de partager. Une question nous a accompagnés tout au long de l’enquête : comment les designers créent-ils avec Blender ?<br>    Nous l’avons resserrée en une problématique :<br>    <strong>En quoi le choix de cet outil libre et gratuit transforme-t-il les méthodes des designers qui l’utilisent, et qu’est-ce qui a rendu Blender aussi populaire ?</strong><br>    Cette question en ouvre d’autres, que nous développons dans l’enquête : pourquoi choisit-on Blender plutôt qu’un autre logiciel libre ? Comment apprend-on à concevoir avec lui ? Que change-t-il à la conduite d’un projet ? Que partage-t-on autour de lui ? Et quelle place les designers ont-ils eue dans sa conception ?<br><br><h3>Une étude centrée sur les pratiques de design</h3><br>L’axe 2 du cours porte sur les pratiques et méthodes de design qui mobilisent les logiciels libres et les communs numériques, et sur les projets réalisés avec eux. Nous le lisons à travers Blender, qui est ici un outil de conception : on y prépare un brief, on y rassemble des références, on y modélise, on y produit un rendu, puis on livre un fichier à un client.<br>    Nous parlons de « créateurs » ou de « designers » au sens large : motion designers, artistes 3D, animateurs, illustrateurs, designer graphique. Tous conçoivent des images, des objets ou des séquences, pour répondre à une commande ou à une intention personnelle.<br>    Nous suivons trois entrées :<br>– <strong>Les pratiques</strong> : comment un créateur choisit son outil, apprend, se fait aider, travaille et se rémunère avec lui.<br>– <strong>Les méthodes</strong> : comment un projet s’organise (brief, direction artistique, moodboard, production, finalisation, livrables) et quelle place y prend le choix d’un outil libre.<br>– <strong>Les projets</strong> : des scènes, des vidéos et des films réalisés sous Blender, comme une scène inspirée d’Avatar, des annonces pour des équipes esport, Le Vertige ou Flow."
+  },
+  {
+   "index": 2,
+   "unit": 0,
+   "kind": "intro",
+   "num": "",
+   "title": "Introduction",
+   "head": "Introduction",
+   "first": false,
+   "left": "pages/p006.webp",
+   "right": "pages/p007.webp",
+   "obj": "tab_entretiens",
+   "kicker": "Tableau",
+   "cap_t": "Les six créateurs interrogés",
+   "cap": "Le tableau de la méthodologie devient six cartes : profil, logiciels principaux et format de l’entretien.",
+   "html": "    Pour relier ces observations à des repères théoriques, nous mobilisons plusieurs lectures, comme grilles de lecture et sans prétendre à une analyse théorique complète : Ivan Illich sur la maîtrise de l’outil et sur l’apprentissage hors de l’école, Jacques Rancière sur l’apprentissage sans maître explicateur, Jean Lave et Etienne Wenger sur les communautés de pratique, Elinor Ostrom sur les règles qui organisent une ressource partagée, Enzo Mari sur le partage des plans de conception et Victor Papanek sur la responsabilité sociale du designer. Les références complètes figurent en notes de bas de page et en bibliographie.<br><br><h3>Méthodologie</h3><br>Nous avons mené six entretiens avec des créateurs, à partir d’un guide commun de seize questions, puis analysé chacun par thèmes. Cinq d’entre eux travaillent principalement sous Blender ; le sixième utilise surtout d’autres logiciels libres et sert de point de comparaison.<br>    Nous nous appuyons aussi sur quatre entretiens menés par d’autres groupes de la classe auprès d’acteurs du design dans les projets libres : Julien Taquet (Paged.js), Morgane Chevalier (DINUM), Arnaud Bridou (commun Osuny) et Valentin Chaput (Decidim). Nous avons enfin observé le Discord officiel de Blender, la page de dons de la fondation et les résultats de recherche YouTube (captures du 2 novembre 2026), et mené une recherche documentaire.<br>    <strong>Limites.</strong> Nos créateurs ont été repérés parce que leurs productions étaient visibles en ligne : nous n’avons interrogé ni studio ni personne ayant cessé d’utiliser Blender. Certaines de nos questions orientaient vers la communauté ou la diffusion de Blender. Les transcriptions de Hugo et de Waterson sont reformulées pour la lecture, et l’accord de citation n’est documenté que pour Wolfy et le designer graphique.<br><br><h3>Annonce du plan</h3><br>Nous suivons le parcours d’un créateur avec Blender en quatre temps :<br>1. <strong>Choisir Blender</strong> : la gratuité, la dépendance aux abonnements et la maîtrise des fichiers, puis l’apprentissage par les tutoriels. Le choix de l’outil y apparaît comme une première décision de conception.<br>2. <strong>Concevoir avec Blender</strong> : la communauté comme lieu d’apprentissage, les méthodes de projet, les chaînes de production, les livrables et les contraintes (temps, matériel, revenus) qui orientent la conception."
+  },
+  {
+   "index": 3,
+   "unit": 0,
+   "kind": "intro",
+   "num": "",
+   "title": "Introduction",
+   "head": "Introduction",
+   "first": false,
+   "left": "pages/p008.webp",
+   "right": "pages/p009.webp",
+   "obj": "plan",
+   "kicker": "Schéma",
+   "cap_t": "Le plan en quatre étapes",
+   "cap": "Les quatre temps du parcours suivi par l’enquête, du choix de Blender à la conception de Blender.",
+   "html": "3. <strong>Partager avec et autour de Blender</strong> : les ressources partagées, la transmission des savoirs, le partage des fichiers de conception et les retours des utilisateurs vers le logiciel.<br>4. <strong>Concevoir Blender</strong> : la place des artistes et des designers dans le développement de Blender, comparée à celle qu’ils occupent dans d’autres logiciels libres de création, et ce que cela change à l’image du libre.<br>    Chaque partie s’ouvre sur un encadré qui précise son lien avec l’axe 2. La plupart des sous-parties se ferment sur un court passage théorique, la question qu’il soulève et nos hypothèses. La conclusion propose une matrice qui met en regard les pratiques observées."
+  },
+  {
+   "index": 4,
+   "unit": 1,
+   "kind": "part",
+   "num": "1",
+   "title": "Choisir Blender",
+   "head": "1. Choisir Blender",
+   "first": true,
+   "left": "pages/p010.webp",
+   "right": "pages/p011.webp",
+   "obj": "partie1",
+   "kicker": "Objet",
+   "cap_t": "Partie 1",
+   "cap": "Avant de concevoir quoi que ce soit, un designer choisit ses outils.",
+   "html": "<strong>Lien avec l’axe 2</strong>. Avant de concevoir quoi que ce soit, un designer choisit ses outils. Ce choix engage sa pratique : il détermine ce qu’il pourra produire, combien cela lui coûtera, et s’il gardera la maîtrise de ses fichiers. Cette partie observe comment nos créateurs ont choisi Blender, et comment ils ont appris à concevoir avec lui.<br>    Les cinq créateurs qui travaillent sous Blender y sont arrivés d’abord parce qu’il ne coûte rien. Mais le prix n’est pas le seul critère : la dépendance à un abonnement et la maîtrise de ses propres fichiers reviennent aussi dans nos entretiens. La gratuité explique le premier pas ; ce qui les a fait rester se trouve autour du logiciel, à commencer par un grand nombre de tutoriels."
+  },
+  {
+   "index": 5,
+   "unit": 2,
+   "kind": "section",
+   "num": "1.1",
+   "title": "La gratuité, premier déclencheur",
+   "head": "1. Choisir Blender",
+   "first": true,
+   "left": "pages/p012.webp",
+   "right": "pages/p013.webp",
+   "obj": "portefeuille",
+   "kicker": "Objet",
+   "cap_t": "Un portefeuille vide",
+   "cap": "Il résume le point de départ de presque tous nos créateurs : ils voulaient faire de la 3D sans avoir les moyens de payer une licence.",
+   "html": "<strong>Le prix, premier critère de choix.</strong> Les cinq créateurs sous Blender citent la gratuité avant toute autre raison. Wolfy d’Arkan résume son parcours en une phrase : « Le prix a été le facteur de départ. » Théo le dit plus directement encore :<br>    <em>« Au tout début, vraiment, c’était parce que c’était gratuit. Je n’avais pas fait une grande comparaison des logiciels. »</em><br>— Théo, freelance 3D<br>    Plusieurs ont pourtant essayé des logiciels payants. En 2011, Wolfy teste les versions de démonstration de Maya et de Cinema 4D, et comprend vite qu’il n’« amortirait pas l’investissement ». Théo essaie Cinema 4D, « intéressant pour le motion design », mais hors de son budget. Le choix de l’outil ne résulte donc pas d’une comparaison de fonctionnalités, mais d’un arbitrage entre ce que l’on veut concevoir et ce que l’on peut dépenser.<br>    <strong>La gratuité dans les moments de fragilité.</strong> Le cas de Waterson montre que la gratuité compte surtout lorsque la situation professionnelle est incertaine. Après ses études, au chômage, il veut continuer la 3D sans pouvoir payer Cinema 4D, qu’il utilisait jusque-là :<br>    <em>« J’avais beaucoup de temps disponible, des projets freelance qui me demandaient Blender et pas d’argent pour payer Cinema 4D. Blender était gratuit : tout me poussait à l’apprendre. »</em><br>— Waterson, animateur 3D<br>    Pour Hugo, Blender est « un premier pas qui ne coûte rien : tu peux essayer », là où « les licences pour les professionnels coûtent vite cher ».<br>    <strong>Une porte d’entrée, pas une garantie.</strong> La gratuité retire le risque financier de l’essai, mais elle ne suffit pas à faire rester. Hugo a commencé la 3D pour créer ses propres modèles de jeu vidéo : « J’ai essayé et j’ai détesté : la prise en main était assez compliquée. » Il ne reprend que six mois plus tard, quand il trouve « de bons tutos ». Waterson avait déjà abandonné une première fois au lycée, faute de souris. Sa migration tient aussi à ses bases acquises sur Cinema 4D : il a surtout « réappris sur Blender des bases [qu’il] connaissai[t] déjà ».<br>    Pour un"
+  },
+  {
+   "index": 6,
+   "unit": 2,
+   "kind": "section",
+   "num": "1.1",
+   "title": "La gratuité, premier déclencheur",
+   "head": "1. Choisir Blender",
+   "first": false,
+   "left": "pages/p014.webp",
+   "right": "pages/p015.webp",
+   "obj": "fig_cout",
+   "kicker": "Figure",
+   "cap_t": "Graphique comparatif du coût annuel d’une licence 3D en 2026",
+   "cap": "Les barres reprennent les prix annuels relevés en 2026 : Maya 2 263 € (Autodesk), Maxon One avec Cinema 4D 1 426 €, Houdini Core 1 475 $ et Indie 299 $ (SuperRenders Farm), Blender 0 €.",
+   "html": "designer, la gratuité agit donc d’abord comme une condition d’accès : elle permet d’expérimenter, de se tromper et de recommencer sans engager d’argent. Elle ne garantit pas, en revanche, que l’outil sera adopté dans la durée."
+  },
+  {
+   "index": 7,
+   "unit": 3,
+   "kind": "section",
+   "num": "1.2",
+   "title": "La dépendance logicielle : abonnement et maîtrise des fichiers",
+   "head": "1. Choisir Blender",
+   "first": true,
+   "left": "pages/p016.webp",
+   "right": "pages/p017.webp",
+   "obj": "disque_dur",
+   "kicker": "Objet",
+   "cap_t": "Un disque dur rempli d’anciens projets",
+   "cap": "Il représente une contrainte moins visible que le prix : pouvoir rouvrir ses fichiers dans cinq ou dix ans, sans dépendre d’un abonnement.",
+   "html": "<strong>La réticence face à la location.</strong> Au-delà du prix, plusieurs interviewés se montrent réticents face à la logique de location. Quand Adobe passe au Creative Cloud, Wolfy refuse de suivre :<br>    <em>« Je préfère payer une fois pour un logiciel et pouvoir l’utiliser sans autre limites que celui d’avoir une machine encore capable de le faire fonctionner que de payer un abonnement. »</em><br>— Wolfy d’Arkan, artiste technique et illustrateur<br>    Théo, qui paie déjà la suite Adobe, constate que « les abonnements s’additionnent vite ». Il apprécie de « ne pas avoir l’impression que tout [son] travail dépend d’un abonnement [qu’il doit] maintenir ».<br>    <strong>Du prix aux valeurs.</strong> Le designer graphique, qui travaille sur d’autres logiciels libres que Blender, décrit le même glissement. Au début, « c’était l’argent » : l’abonnement Adobe pesait lourd face à des revenus incertains (trad.). Puis la motivation est devenue une question de valeurs : il n’a plus voulu que ses fichiers et sa façon de travailler dépendent « des décisions tarifaires d’une seule entreprise » (trad.). Wolfy fait le même chemin, quand il ajoute qu’« une certaine forme d’engagement philosophique a désormais pris le pas ».<br>    <strong>Ce que la dépendance change à la pratique du design.</strong> Ces témoignages portent moins sur le prix que sur la maîtrise de l’outil : pouvoir ouvrir ses fichiers, les conserver et poursuivre un projet sans renouveler un abonnement ni dépendre d’un changement de tarif. Pour un designer, cette question a des effets concrets sur le projet :<br>– <strong>la reprise d’un projet</strong> : un fichier ancien doit pouvoir être rouvert pour être modifié à la demande d’un client ;<br>– <strong>l’archivage</strong> : le portfolio et les sources d’un créateur constituent sa mémoire de travail ;<br>– <strong>la transmission</strong> : un fichier que l’on peut ouvrir sans licence peut être partagé avec un collaborateur, un étudiant ou une communauté ;"
+  },
+  {
+   "index": 8,
+   "unit": 3,
+   "kind": "section",
+   "num": "1.2",
+   "title": "La dépendance logicielle : abonnement et maîtrise des fichiers",
+   "head": "1. Choisir Blender",
+   "first": false,
+   "left": "pages/p018.webp",
+   "right": "pages/p019.webp",
+   "obj": "disque_dur",
+   "kicker": "Objet",
+   "cap_t": "Un disque dur rempli d’anciens projets (suite)",
+   "cap": "Il représente une contrainte moins visible que le prix : pouvoir rouvrir ses fichiers dans cinq ou dix ans, sans dépendre d’un abonnement.",
+   "html": "– <strong>la continuité de l’activité</strong> : en période de revenus faibles, un abonnement non renouvelé peut interrompre l’accès à ses propres outils.<br>    <strong>Repère théorique.</strong> Ivan Illich appelle « outil convivial » un outil que son utilisateur peut maîtriser et mettre au service de ses propres fins, par opposition à un outil qui, passé un certain seuil, rend son utilisateur dépendant de l’institution qui le contrôle. Nous reprenons cette idée comme grille de lecture, sans l’attribuer à nos interviewés, qui ne la formulent pas ainsi. Dans nos entretiens, la maîtrise de l’outil prend plus de place avec l’expérience : elle est formulée par Wolfy et par le designer graphique, qui travaillent depuis plusieurs années avec des logiciels libres, plus que par les créateurs arrivés récemment sur Blender. La lecture d’Illich invite alors à se demander si la gratuité et la maîtrise sont deux critères distincts, et surtout pourquoi, parmi tous les logiciels libres et gratuits, c’est Blender qui s’impose.<br>    <strong>Question soulevée.</strong> La maîtrise de l’outil (abonnement, propriété et pérennité des fichiers) pèse-t-elle autant que la gratuité dans le choix des créateurs et, puisque d’autres logiciels libres sont eux aussi gratuits, pourquoi est-ce Blender qu’ils adoptent et gardent ?<br>    <strong>Nos hypothèses.</strong> Nous supposons d’abord que la gratuité favorise l’essai, mais que la continuité dépend d’autre chose : un projet motivant et des ressources pour apprendre. La gratuité faciliterait surtout la migration de ceux qui ont déjà des bases en 3D, comme Waterson. Nous pensons ensuite que la maîtrise de l’outil est un critère distinct du prix, qui prend de l’importance avec l’expérience, comme le montrent les parcours de Wolfy et du designer graphique. Enfin, si d’autres logiciels libres sont tout aussi gratuits, ce qui distingue Blender se trouverait après le téléchargement : la quantité de tutos, le niveau technique du logiciel et la communauté qui l’entoure."
+  },
+  {
+   "index": 9,
+   "unit": 4,
+   "kind": "section",
+   "num": "1.3",
+   "title": "Les tutos comme méthode d’apprentissage du design",
+   "head": "1. Choisir Blender",
+   "first": true,
+   "left": "pages/p020.webp",
+   "right": "pages/p021.webp",
+   "obj": "donut",
+   "kicker": "Objet",
+   "cap_t": "Un donut croqué",
+   "cap": "C’est la référence au tutoriel du donut, que presque tout débutant sur Blender a suivi. Théo et Waterson le citent tous les deux spontanément.",
+   "html": "<strong>Blender est très présent sur YouTube.</strong> Chercher à apprendre la 3D mène presque automatiquement à Blender. Corentin l’a vécu ainsi : « quand tu mets genre comment faire un poisson 3D genre 90 [%] des tutos c’est blender ». Hugo fait le même constat :<br>    <em>« Si tu veux faire quelque chose, tu cherches sur YouTube et tu trouves forcément le tuto de quelqu’un qui l’a déjà fait. »</em><br>— Hugo (Brago), artiste 3D freelance<br>    <strong>Un rite de passage commun.</strong> Théo a fait « le fameux tuto du donut, comme tout le monde ». Waterson a enchaîné « le fameux tutoriel du donut, puis celui de la chaise », sans forcément les finir. Ce qui compte, c’est la première image obtenue : « Le fait de partir de presque rien et d’arriver à une image », se souvient Théo.<br>    <strong>Comment fonctionne un tuto.</strong> Un tutoriel vidéo repose sur un principe simple : un créateur réalise un objet devant la caméra, étape par étape, et l’apprenant reproduit chaque geste sur son propre écran. Il n’y a pas de cours théorique préalable : on apprend la fonction d’un outil au moment où l’on en a besoin pour avancer. L’apprenant peut mettre en pause, revenir en arrière, recommencer une étape ratée. Le rythme est donc fixé par lui, et non par un enseignant.<br>    <strong>Le tuto structure un premier projet complet.</strong> Ces tutos transmettent aussi une façon de concevoir : mener un objet de bout en bout. Le donut, comme la chaise qui le suit chez Waterson, fait traverser sur un seul objet les grandes étapes d’une scène 3D :<br>– <strong>la forme</strong> : modéliser un volume simple, puis l’affiner ;<br>– <strong>la matière</strong> : définir les matériaux et les textures ;<br>– <strong>la lumière</strong> : placer les sources et composer l’éclairage ;<br>– <strong>le rendu</strong> : produire l’image finale.<br>    Pour Théo, l’intérêt est d’« arriver à une image » : le tuto fonctionne comme un"
+  },
+  {
+   "index": 10,
+   "unit": 4,
+   "kind": "section",
+   "num": "1.3",
+   "title": "Les tutos comme méthode d’apprentissage du design",
+   "head": "1. Choisir Blender",
+   "first": false,
+   "left": "pages/p022.webp",
+   "right": "pages/p023.webp",
+   "obj": "fig_youtube",
+   "kicker": "Figure",
+   "cap_t": "Recherche sur YouTube « tuto 3D » en 2026",
+   "cap": "Un mur de vignettes de tutoriels, comme la recherche « tuto 3D » sur YouTube, où Blender domine.",
+   "html": "premier projet complet, du vide au rendu final. Il transmet une méthode de travail par étapes, proche de celle que les créateurs appliqueront ensuite en commande (voir partie 2). Le débutant apprend ainsi à manipuler un logiciel, mais aussi à organiser un projet.<br>    <strong>Les tutos retiennent.</strong> Théo est resté sur Blender « parce que les tutos [qu’il] regardai[t] utilisaient Blender, les gens [qu’il] suivai[t] aussi ». Changer de logiciel aurait signifié tout reprendre :<br>    <em>« Changer de logiciel, ce n’est pas juste l’installer : il faut retrouver ses habitudes, réapprendre des choses… »</em><br>— Théo, freelance 3D<br>    On retrouve ici une forme de dépendance, non plus financière mais liée aux habitudes de travail et aux ressources d’apprentissage.<br>    <strong>Un apprentissage autodidacte.</strong> Aucun de nos interviewés n’a suivi de formation à Blender. Théo est « autodidacte à 100 % » : la 3D, « c’était le soir, les week-ends, sur [son] temps libre ». Hugo a « tout appris en autodidacte, avec des vidéos YouTube », sans payer de formation ni passer par une école. Corentin résume ce principe :<br>    <em>« si tout est sur Internet bah tu peux tout apprendre sur Internet par définition »</em><br>— Corentin, motion designer et artiste 3D<br>    Cet apprentissage n’a pas toujours existé sous cette forme. Quand Wolfy commence en 2011, il y a « peu de tutoriels vidéos mais de nombreux pdf et forums ». L’abondance actuelle s’est donc construite sur une quinzaine d’années de production communautaire. Elle laisse aussi des lacunes : apprendre au gré de ses besoins ne couvre pas tout. Théo le note : « j’avais aussi des trous dans les bases ».<br>    <strong>Repère théorique : apprendre sans école, apprendre sans maître explicateur.</strong> Dans <em>Une société sans école</em>, Ivan Illich défend l’idée que l’essentiel de ce que l’on sait s’apprend hors de l’institution scolaire, et propose de remplacer l’école par des « réseaux » qui mettent en relation ceux qui veulent apprendre une compétence avec ceux qui la pratiquent déjà. YouTube, les forums et les Discord de Blender jouent aujourd’hui un rôle proche : ils relient un débutant à un pair qui a déjà résolu le problème qu’il rencontre. Jacques Rancière, dans <em>Le Maître ignorant</em>, raconte l’expérience de Joseph Jacotot, un pédagogue qui fit apprendre le français à des étudiants sans leur expliquer quoi que ce soit, en leur donnant seulement un livre bilingue à étudier par eux-mêmes. Pour Rancière, l’explication"
+  },
+  {
+   "index": 11,
+   "unit": 4,
+   "kind": "section",
+   "num": "1.3",
+   "title": "Les tutos comme méthode d’apprentissage du design",
+   "head": "1. Choisir Blender",
+   "first": false,
+   "left": "pages/p024.webp",
+   "right": "pages/p025.webp",
+   "obj": "fig_donut_etapes",
+   "kicker": "Figure",
+   "cap_t": "Les quatre étapes du tuto du donut : forme, matière, lumière, rendu",
+   "cap": "Le même donut à quatre étapes : la forme en pâte grise, la matière et le glaçage, la lumière, puis l’image finale encadrée.",
+   "html": "installe une hiérarchie entre celui qui sait et celui qui ne sait pas ; il défend au contraire l’égalité des intelligences et l’émancipation de celui qui apprend par sa propre recherche. Le tuto n’est pas tout à fait cela, puisqu’on y montre et explique des gestes. Mais l’apprenant y choisit ce qu’il veut apprendre, à son rythme, sans évaluation ni diplôme, et passe sans transition du statut d’élève à celui de créateur, puis parfois de transmetteur.<br>    <strong>Question soulevée.</strong> L’abondance de tutos est-elle une cause ou une conséquence de la diffusion de Blender, et quelle méthode de conception transmet-elle aux débutants ?<br>    <strong>Nos hypothèses.</strong> Nous voyons d’abord dans cette abondance une boucle d’auto-renforcement : plus d’utilisateurs produisent plus de tutos, qui attirent encore plus d’utilisateurs. Waterson la formule lui-même lorsqu’il explique que « quand quelque chose est gratuit et bien, les gens en parlent », puis que « certaines [personnes] font des tutoriels ». Cette boucle reposerait sur le fait que les apprenants deviennent à leur tour des transmetteurs, comme Hugo et Wolfy qui publient aujourd’hui leurs propres tutoriels (voir partie 3). Nous supposons enfin que les tutos transmettent une véritable méthode de projet par étapes (forme, matière, lumière, rendu), mais qu’un apprentissage guidé par les besoins immédiats peut laisser des lacunes sur les bases, que l’école comblerait plus systématiquement."
+  },
+  {
+   "index": 12,
+   "unit": 5,
+   "kind": "part",
+   "num": "2",
+   "title": "Concevoir avec Blender",
+   "head": "2. Concevoir avec Blender",
+   "first": true,
+   "left": "pages/p026.webp",
+   "right": "pages/p027.webp",
+   "obj": "partie2",
+   "kicker": "Objet",
+   "cap_t": "Partie 2",
+   "cap": "Cette partie porte sur le cœur de l’axe : les méthodes de projet et les projets réalisés avec un logiciel libre.",
+   "html": "<strong>Lien avec l’axe 2.</strong> Cette partie porte sur le cœur de l’axe : les méthodes de projet et les projets réalisés avec un logiciel libre. Elle observe comment nos créateurs apprennent à concevoir avec la communauté, comment ils organisent une commande, quels fichiers ils livrent, et comment les contraintes de temps, de matériel et de revenus orientent leurs choix de conception.<br>    Une fois adopté, Blender devient d’abord un outil qu’on apprend avec les autres, puis un outil de travail. Nos interviewés l’utilisent pour des commandes rémunérées, mais rarement seul : il s’insère dans des chaînes de production mêlant plusieurs logiciels, et dans une économie d’indépendants où le réseau compte autant que le logiciel."
+  },
+  {
+   "index": 13,
+   "unit": 6,
+   "kind": "section",
+   "num": "2.1",
+   "title": "La communauté comme atelier de conception",
+   "head": "2. Concevoir avec Blender",
+   "first": true,
+   "left": "pages/p028.webp",
+   "right": "pages/p029.webp",
+   "obj": "ecran_notifs",
+   "kicker": "Objet",
+   "cap_t": "Un écran couvert de notifications",
+   "cap": "C’est là que se joue une grande partie de l’entraide.",
+   "html": "<strong>Une entraide organisée par spécialité.</strong> Le Discord officiel « Blender Community » comptait 222 126 membres, dont 56 693 connectés, lors de notre observation du 2 novembre 2026. Il est structuré en salons d’aide par spécialité (modélisation, sculpture, matériaux, rendu, animation, simulations, scripts), avec des salons de discussion, des concours et des espaces de travail. Cette organisation reprend les grandes étapes d’un projet 3D : un créateur bloqué à une étape précise de sa conception trouve un espace dédié à cette étape.<br>    <strong>Un lieu d’apprentissage et de sortie de l’isolement.</strong> Pour nos créateurs, cette communauté est d’abord un lieu d’apprentissage. Théo s’en sent membre :<br>    <em>« C’est là que j’ai appris, donc ça compte pour moi. Les tutos, les discussions, les gens qui prennent quelques minutes pour expliquer un problème… »</em><br>— Théo, freelance 3D<br>    Elle sert aussi à sortir de l’isolement : « tu travailles seul depuis plusieurs jours, tu postes une image, quelqu’un te fait un retour utile et ça te débloque ».<br>    Nos interviewés valorisent surtout l’aide humaine, adaptée à leur projet. Pour Hugo, <em>« la meilleure aide, c’est l’aide humaine, que ce soit par message privé sur les réseaux ou grâce à des contacts »</em>. Wolfy la préfère au support des éditeurs commerciaux, qu’il juge dégradé par l’usage de l’IA : <em>« je préfère de</em>"
+  },
+  {
+   "index": 14,
+   "unit": 6,
+   "kind": "section",
+   "num": "2.1",
+   "title": "La communauté comme atelier de conception",
+   "head": "2. Concevoir avec Blender",
+   "first": false,
+   "left": "pages/p030.webp",
+   "right": "pages/p031.webp",
+   "obj": "fig_discord_membres",
+   "kicker": "Figure",
+   "cap_t": "Capture d’écran du Discord officiel de Blender montrant le nombre de membres",
+   "cap": "Le Discord « Blender Community » le 2 novembre 2026 : 222 126 membres, dont 56 693 connectés.",
+   "html": "<em>loin une communauté active à la prétendue assistances des logiciels actuelles ».</em><br>    <strong>Les retours entre pairs : une critique sans professeur.</strong> En école de design, la critique collective d’un projet en cours est une méthode courante : on présente un travail inachevé, et le groupe aide à voir ce qui fonctionne et ce qui bloque. Cette pratique rejoint l’idée de Rancière évoquée en partie 1 : on peut progresser sans qu’un maître explique, à condition d’être placé face à des œuvres et à des regards égaux au sien. La communauté de Blender reproduit cette critique, mais en dehors de toute institution et sans hiérarchie entre enseignant et élève. Quand Théo poste l’image d’un travail en cours, ce sont d’autres créateurs, parfois débutants eux aussi, qui lui répondent. Le retour ne porte pas seulement sur une difficulté technique : il porte sur une image, c’est-à-dire sur un état intermédiaire du projet, et aide le créateur à décider de la suite.<br>    <strong>Les challenges : s’entraîner à répondre à un brief.</strong> La communauté organise aussi des concours. Certains sont hebdomadaires, sur un thème imposé, comme le décrit Corentin ; d’autres réunissent selon lui des dizaines de milliers de participants. Il insiste sur leur ouverture : « il y a un peu ce truc-là de genre tout niveau sont acceptés ». Les débutants y progressent « parce que tu sais"
+  },
+  {
+   "index": 15,
+   "unit": 6,
+   "kind": "section",
+   "num": "2.1",
+   "title": "La communauté comme atelier de conception",
+   "head": "2. Concevoir avec Blender",
+   "first": false,
+   "left": "pages/p032.webp",
+   "right": "pages/p033.webp",
+   "obj": "fig_discord_salons",
+   "kicker": "Figure",
+   "cap_t": "Capture d’écran de l’organisation du Discord officiel de Blender avec les salons d’aide par catégorie",
+   "cap": "Les salons d’aide par spécialité : modélisation, sculpture, matériaux, rendu, animation, simulations, scripts.",
+   "html": "ils sont genre dans un écosystème un peu de création ». Dans le challenge qu’il décrit, les participants créent un personnage pour un jeu de cartes, avec de nombreuses restrictions « pour que toutes les animations soient un peu dans le même style ». Ce cadre fonctionne comme un brief collectif : un thème, des contraintes de style, un format et une échéance, partagés par tous. Les participants apprennent ainsi à concevoir sous contraintes, exactement comme ils devront le faire pour un client, et peuvent comparer leurs réponses à celles des autres.<br>    <strong>Un apprentissage décrit comme exigeant.</strong> Cette entraide ne supprime pas la difficulté de la 3D. Corentin a commencé et arrêté plusieurs fois, avec « un trou de six mois », et connaît « pas mal de gens qui ont commencé qui ont abandonné qui ont fait des pauses ». Il attribue cette difficulté à la 3D en général plutôt qu’au caractère libre de Blender. La communauté est aussi décrite comme pouvant décourager. Théo le note : « Tu vois des gens très forts et tu peux avoir l’impression de ne pas avancer. » Waterson, pourtant professionnel, trouve certaines discussions du Discord « tellement spécialisées » qu’il n’en comprend pas le sujet.<br>    <strong>Repère théorique : la communauté de pratique.</strong> Jean Lave et Etienne Wenger ont décrit l’apprentissage comme une participation progressive à"
+  },
+  {
+   "index": 16,
+   "unit": 6,
+   "kind": "section",
+   "num": "2.1",
+   "title": "La communauté comme atelier de conception",
+   "head": "2. Concevoir avec Blender",
+   "first": false,
+   "left": "pages/p034.webp",
+   "right": "pages/p035.webp",
+   "obj": "fig_challenge",
+   "kicker": "Figure",
+   "cap_t": "Page du challenge #1221 « Colorful Cartoon Monster » : thème, échéance et règles (Blender Artists, 2026)",
+   "cap": "Un brief collectif : un thème, une échéance et des règles communes, et des monstres colorés en réponse.",
+   "html": "une « communauté de pratique », c’est-à-dire un groupe de personnes qui partagent une activité et apprennent en la pratiquant ensemble. Le nouveau venu commence par une « participation périphérique légitime » : il observe, réalise des tâches simples, puis prend peu à peu une place centrale, jusqu’à transmettre à son tour. Le parcours de nos créateurs suit ce schéma : on reproduit le donut, on poste une première image, on participe à un challenge, puis on répond aux questions des autres. Mais ce modèle suppose que le passage de la périphérie au centre soit possible pour tous, ce que les abandons décrits par Corentin et le découragement évoqué par Théo viennent nuancer.<br>    <strong>Question soulevée.</strong> La communauté compense-t-elle la difficulté de la 3D, ou ne retient-elle que les plus déterminés ?<br>    <strong>Nos hypothèses.</strong> Nous pensons que l’entraide et les challenges transforment un apprentissage solitaire en expérience collective, en reprenant des méthodes de design (critique entre pairs, brief contraint), ce qui limite les abandons. Mais une sélection pourrait aussi s’opérer : ceux qui restent seraient les plus motivés, et ceux qui ne trouvent pas leur place à la périphérie de la communauté abandonneraient sans laisser de trace. Ce biais toucherait aussi notre propre échantillon, composé uniquement de créateurs qui ont persévéré."
+  },
+  {
+   "index": 17,
+   "unit": 7,
+   "kind": "section",
+   "num": "2.2",
+   "title": "La chaîne de conception : du brief au rendu",
+   "head": "2. Concevoir avec Blender",
+   "first": true,
+   "left": "pages/p036.webp",
+   "right": "pages/p037.webp",
+   "obj": "deux_ecrans",
+   "kicker": "Objet",
+   "cap_t": "Deux écrans côte à côte",
+   "cap": "Sur l’un, Blender ; sur l’autre, Photoshop ou After Effects. Ils montrent que Blender prend en charge l’essentiel de la 3D, mais rarement l’ensemble du projet.",
+   "html": "<strong>Des chaînes de production hybrides.</strong> Chez nos créateurs, Blender est complété par des logiciels payants pour la retouche, le montage, le compositing ou les vêtements :<br>– Pour une annonce d’équipe esport, Théo part d’un brief de trois lignes sur Discord, rassemble ses références sur PureRef, construit la scène dans Blender, puis finit dans Photoshop et After Effects, en quatre jours au total.<br>– Hugo réalise sa scène inspirée d’Avatar dans Blender, mais passe par Nuke, logiciel de compositing du cinéma, pour retravailler l’image finale.<br>– Waterson combine Blender avec Marvelous Designer pour les vêtements de ses personnages.<br>    <strong>Les étapes d’une commande.</strong> En comparant ces deux chaînes de travail, on retrouve les étapes classiques d’un projet de design :<br>– <strong>Demande</strong> : script fourni par les auteurs (Corentin) ; brief de trois lignes sur Discord (Théo).<br>– <strong>Analyse des besoins</strong> : repérage des besoins visuels par les chargés de production (Corentin) ; lecture du brief (Théo).<br>– <strong>Recherche et références</strong> : direction artistique, moodboards, styles (Corentin) ; moodboard sur PureRef (Théo).<br>– <strong>Production</strong> : Blender (Corentin) ; Blender, rendu Cycles (Théo).<br>– <strong>Finalisation</strong> : post-production dans After Effects (Corentin) ; Photoshop et After Effects (Théo).<br>– <strong>Livraison</strong> : séquences pour le film ou la vidéo (Corentin) ; annonce livrée en quatre jours (Théo).<br>    Blender occupe l’étape centrale de production. Les étapes en amont (brief, références, direction artistique) et en aval (finalisation, livraison) mobilisent d’autres outils, libres ou non.<br>    <strong>La direction artistique, une part du métier.</strong> Chez Corentin, le rôle a changé avec sa situation. En freelance, on l’appelait « vraiment juste pour la réalisation », avec « le côté très technicien ». Salarié de la boîte de production, il est « le seul avec la vision"
+  },
+  {
+   "index": 18,
+   "unit": 7,
+   "kind": "section",
+   "num": "2.2",
+   "title": "La chaîne de conception : du brief au rendu",
+   "head": "2. Concevoir avec Blender",
+   "first": false,
+   "left": "pages/p038.webp",
+   "right": "pages/p039.webp",
+   "obj": "fig_chaine",
+   "kicker": "Figure",
+   "cap_t": "Schéma de la chaîne de travail de Corentin et de Théo lors d’un projet",
+   "cap": "La chaîne de travail de Théo et de Corentin, du brief au rendu : Blender au centre, entouré d’autres outils.",
+   "html": "artistique dans la boîte » : il définit la direction artistique, construit des moodboards et des styles, et en discute avec les auteurs et les réalisateurs avant de lancer la production. Il y voit un intérêt :<br>    <em>« plus les gens ils échangent leur point de vue […] ils challengent leurs idées plus tu vas loin »</em><br>— Corentin, motion designer et artiste 3D<br>    La production ne démarre que lorsque tout est défini ; sinon, dit-il, on fait du « rétro pédalage ». Ce témoignage montre que l’outil ne définit pas à lui seul le rôle du créateur. Avec le même logiciel, Corentin passe d’une position d’exécutant technique à une position de concepteur, selon le cadre de travail.<br>    <strong>Deux façons de concevoir : la commande et le projet personnel.</strong> Pour ses projets personnels, Corentin décrit l’inverse : une idée venue dans le métro, réalisée en deux soirs, sans script ni dessin préalable, « ça départ sur Blender et ça finit sur Blender », avec After Effects seulement pour le texte et les effets. Un processus cadré sert la commande, une pratique intuitive sert l’expérimentation, et Blender est utilisé dans les deux cas. Le fait de pouvoir mener un projet de bout en bout dans un seul logiciel, sans coût de licence supplémentaire, rend possible cette pratique d’expérimentation rapide.<br>    <strong>Aucun ne cherche à tout faire en libre.</strong> Théo l’assume :<br>    <em>« Je ne me dis pas : \"Il faut absolument que tout soit libre\", ou l’inverse. Je cherche un ensemble qui fonctionne pour moi. »</em><br>— Théo, freelance 3D<br>    Il apprécie pourtant dans Blender de « pouvoir faire beaucoup d’étapes au même endroit », de la modélisation au rendu. Même Wolfy, le plus engagé pour le libre, garde des logiciels propriétaires « principalement pour des raisons de compatibilités ». Le choix des outils semble donc composé étape par étape, selon les besoins du projet, plutôt que par principe."
+  },
+  {
+   "index": 19,
+   "unit": 8,
+   "kind": "section",
+   "num": "2.3",
+   "title": "Les livrables : quand le fichier doit circuler",
+   "head": "2. Concevoir avec Blender",
+   "first": true,
+   "left": "pages/p040.webp",
+   "right": "pages/p041.webp",
+   "obj": "cle_usb",
+   "kicker": "Objet",
+   "cap_t": "Une clé USB",
+   "cap": "Elle représente le moment où le travail quitte l’atelier du créateur pour être livré.",
+   "html": "<strong>Le client juge le résultat, pas l’outil.</strong> Les échanges courants posent peu de problèmes. Selon Corentin, tout ce qui a « déjà été fait par des milliers d’humains » fonctionne bien, comme envoyer une séquence d’images de Blender vers After Effects. Les clients, eux, s’intéressent peu au logiciel. Ceux de Hugo, dont Decathlon, « se fichaient un peu de la façon dont c’était fait, du moment que c’était joli à la fin ». Théo le confirme : « Le nom du logiciel, souvent, ils ne me le demandent même pas. » Tant que le livrable est une image ou une vidéo, le choix d’un logiciel libre reste invisible pour le client. Le designer est alors libre de choisir son outil.<br>    <strong>Les frictions apparaissent quand le fichier doit vivre ailleurs.</strong> La situation change lorsque le livrable est un fichier de travail destiné à être repris par quelqu’un d’autre. Une agence a demandé à Théo un fichier FBX, et ses matériaux ne sont « pas passés comme prévu à l’export ». Il en a tiré une leçon de méthode : « poser la question des livrables beaucoup plus tôt ». Wolfy contourne ce risque en revenant « aux bases les plus compatibles possibles : suites d’images en jpg, preview en mp4 ». Le choix du format devient ici une décision de conception à part entière, prise dès le début du projet.<br>    <strong>La dépendance des autres.</strong> Des difficultés viennent aussi des fichiers d’autres créatifs : le designer graphique reçoit d’agences des fichiers .ai ou .fig qu’il ne peut pas ouvrir correctement (trad.). On retrouve ici, du côté de la réception, la question de la dépendance logicielle abordée en partie 1 : lorsque les formats sont liés à un éditeur, celui qui n’utilise pas ses logiciels ne peut pas travailler sur les fichiers des autres.<br>    <strong>Question soulevée.</strong> Si le libre convient si bien à la 3D avec Blender, pourquoi certains de nos créateurs continuent-ils d’utiliser Adobe pour la retouche et le montage ?<br>    <strong>Nos hypothèses.</strong> Une première explication tiendrait au marché : en 3D, aucun logiciel propriétaire n’était aussi dominant qu’Adobe l’est en 2D, et la place était donc plus facile à prendre pour un outil libre. Une deuxième tiendrait aux formats : tant"
+  },
+  {
+   "index": 20,
+   "unit": 8,
+   "kind": "section",
+   "num": "2.3",
+   "title": "Les livrables : quand le fichier doit circuler",
+   "head": "2. Concevoir avec Blender",
+   "first": false,
+   "left": "pages/p042.webp",
+   "right": "pages/p043.webp",
+   "obj": "cle_usb",
+   "kicker": "Objet",
+   "cap_t": "Une clé USB (suite)",
+   "cap": "Elle représente le moment où le travail quitte l’atelier du créateur pour être livré.",
+   "html": "que les formats d’échange (images, vidéos) circulent sans difficulté, le logiciel reste invisible pour le client, ce qui laisse le créateur libre de son choix, alors que la retouche et le montage reposent davantage sur des fichiers de travail partagés avec d’autres. Nous supposons enfin que la définition des livrables en amont du projet devient, chez les créateurs qui travaillent avec des outils libres, une étape de méthode à part entière."
+  },
+  {
+   "index": 21,
+   "unit": 9,
+   "kind": "section",
+   "num": "2.4",
+   "title": "Concevoir sous contraintes : temps, matériel et revenus",
+   "head": "2. Concevoir avec Blender",
+   "first": true,
+   "left": "pages/p044.webp",
+   "right": "pages/p045.webp",
+   "obj": "agenda",
+   "kicker": "Objet",
+   "cap_t": "Un agenda à moitié vide et une carte de visite",
+   "cap": "Ils évoquent des revenus irréguliers et l’importance des contacts.",
+   "html": "<strong>Des revenus irréguliers, des coûts à limiter.</strong> La plupart de nos créateurs sont indépendants. Théo vit de la 3D, « mais… ce n’est pas régulier » :<br>    <em>« Tu peux avoir un bon mois, avec plusieurs commandes, et le mois suivant être beaucoup plus calme. »</em><br>— Théo, freelance 3D<br>    Hugo est freelance à temps partiel, avec un autre emploi à côté. Corentin a quitté le freelance pour un poste salarié, jugé moins « précaire », tout en gardant des projets indépendants. Dans ce contexte, l’absence de licence représente pour eux une économie concrète. Pour Hugo, « il n’y a pas besoin de prévoir un budget pour se lancer ».<br>    <strong>Le matériel comme contrainte de conception.</strong> Le coût se déplace vers le matériel. Corentin estime qu’« un PC genre à 1000 balles » suffit pour faire de la 3D de qualité. Mais sur un gros projet, la machine devient une contrainte. Le projet Avatar de Hugo met une minute quarante à s’ouvrir et « Blender plante assez fréquemment ». Théo a dû faire passer le rendu d’une animation de près de vingt heures à environ six heures, en optimisant ses réglages. L’optimisation fait alors partie de la conception : le créateur ajuste la complexité de la scène, l’éclairage ou la qualité du rendu à ce que sa machine peut produire dans le délai prévu.<br>    <strong>Le temps comme contrainte.</strong> Pour gagner du temps, nos créateurs s’appuient sur les ressources partagées : textures, modèles, extensions. Corentin résume l’enjeu : « ton temps c’est le prix de ta facture ». Théo utilise Poly Haven, BlenderKit"
+  },
+  {
+   "index": 22,
+   "unit": 9,
+   "kind": "section",
+   "num": "2.4",
+   "title": "Concevoir sous contraintes : temps, matériel et revenus",
+   "head": "2. Concevoir avec Blender",
+   "first": false,
+   "left": "pages/p046.webp",
+   "right": "pages/p047.webp",
+   "obj": "fig_parcours_waterson",
+   "kicker": "Figure",
+   "cap_t": "Parcours professionnel de Waterson",
+   "cap": "Du lycée au long métrage : les étapes du parcours de Waterson citées dans l’entretien.",
+   "html": "et plusieurs add-ons ; sans eux, « ça [lui] prendrait facilement le double ». Hugo achète quelques extensions : « Certains petits plugins coûtent 20 € et font gagner un temps énorme. »<br>    <strong>Choisir ce que l’on conçoit soi-même.</strong> Cette contrainte oriente les choix de conception. Selon Corentin, on modélise soi-même les éléments principaux de la scène, ceux qui sont très visibles ou doivent être personnalisés, et on récupère le reste : « prends-moi une chaise sur Internet ». Les bibliothèques d’assets deviennent ainsi un outil de méthode, pas seulement un gain de temps : le créateur hiérarchise les éléments de sa scène et concentre son travail de conception sur ceux qui portent l’intention du projet. Nous revenons en partie 3 sur ces ressources partagées.<br>    <strong>Le réseau comme voie d’accès aux projets.</strong> Savoir utiliser Blender ne suffit pas à obtenir des commandes : dans nos entretiens, ce sont presque toujours des contacts qui ont mis les créateurs en relation avec leurs projets. Waterson est entré sur un long métrage grâce à un ami. Il s’agit du <em>Vertige</em> de Quentin Dupieux, sorti en salles le 10 juin 2026, animé sous Blender par une équipe de cinq jeunes diplômés (Creative Bloq ; Sortir à Paris). Sa mission suivante, pour le vidéaste EGO, est venue d’une story relayée par un contact. Hugo, lui, a posté les étapes de son projet Avatar sur les réseaux, ce qui lui a valu des retours de professionnels du cinéma. Les clients de Corentin arrivent par « bouche oreille ». Publier les étapes d’un"
+  },
+  {
+   "index": 23,
+   "unit": 9,
+   "kind": "section",
+   "num": "2.4",
+   "title": "Concevoir sous contraintes : temps, matériel et revenus",
+   "head": "2. Concevoir avec Blender",
+   "first": false,
+   "left": "pages/p048.webp",
+   "right": "pages/p049.webp",
+   "obj": "fig_parcours_hugo",
+   "kicker": "Figure",
+   "cap_t": "Parcours professionnel de Hugo",
+   "cap": "Du premier essai abandonné aux clients : les étapes du parcours d’Hugo citées dans l’entretien.",
+   "html": "projet, comme le fait Hugo, est aussi une manière de montrer une méthode de conception, et pas seulement un résultat.<br>    <strong>Un outil gratuit, une production qui a un coût.</strong> Un logiciel gratuit n’implique pas pour autant une production à coût nul. Le coût de la licence disparaît, mais il reste celui du temps de travail, du matériel, des extensions achetées et des périodes sans commande. La gratuité peut même peser sur la valeur que l’on accorde au travail lui-même. Pour décrocher la mission d’EGO, Waterson a proposé de partager à deux « le tarif prévu pour une personne », sur un projet finalement « beaucoup plus gros que ce que tout le monde imaginait ». L’outil ne coûtait rien, mais le projet a demandé à deux personnes un travail rémunéré comme celui d’une seule.<br>    <strong>Question soulevée.</strong> Blender rend-il le métier de créateur 3D plus accessible, ou seulement moins cher ?<br>    <strong>Nos hypothèses.</strong> Nous pensons que Blender abaisse la barrière financière, mais pas celles du temps d’apprentissage, du matériel, du réseau ni de la précarité du freelance. La gratuité rendrait aussi les créateurs plus faciles à recruter sur des projets à petit budget, comme <em>Le Vertige</em>, ce qui ouvre des possibilités aux jeunes diplômés mais peut aussi tirer les tarifs vers le bas. Enfin, ces contraintes de temps et de matériel ne seraient pas seulement subies : elles façonneraient une méthode de conception propre, faite de hiérarchisation des éléments, de réutilisation de ressources et d’optimisation du rendu."
+  },
+  {
+   "index": 24,
+   "unit": 10,
+   "kind": "part",
+   "num": "3",
+   "title": "Partager avec et autour de Blender",
+   "head": "3. Partager avec et autour de Blender",
+   "first": true,
+   "left": "pages/p050.webp",
+   "right": "pages/p051.webp",
+   "obj": "partie3",
+   "kicker": "Objet",
+   "cap_t": "Partie 3",
+   "cap": "L’axe 2 porte sur la création avec les logiciels libres et les communs numériques.",
+   "html": "<strong>Lien avec l’axe 2.</strong> L’axe 2 porte sur la création avec les logiciels libres et les communs numériques. Cette partie observe ce que les designers utilisent et produisent autour de Blender : des ressources partagées qui entrent dans leurs projets, des savoirs qu’ils transmettent, des fichiers de conception qu’ils publient ou gardent, et des retours qui font évoluer l’outil.<br>    Pour lire cette situation, nous reprenons la définition du commun donnée par Arnaud Bridou, doctorant interrogé par la classe :<br>    <em>« Un commun y a une ressource, une communauté et un ensemble de règles autour qui vont permettre en fait à la communauté de s’organiser autour de cette ressource. »</em><br>— Arnaud Bridou, doctorant, commun Osuny<br>    Autour de Blender, la ressource ne se limite pas au logiciel : elle comprend aussi des tutoriels, des assets, des add-ons et des fichiers. Elinor Ostrom a montré, contre l’idée d’une « tragédie des communs » inévitable, que des communautés peuvent gérer durablement une ressource partagée, à condition de se doter de règles adaptées : qui peut l’utiliser, qui y contribue, comment les conflits sont réglés. Sa question s’applique ici : quelles règles permettent à la communauté de Blender de maintenir sa ressource dans la durée ? Nos entretiens font apparaître un déséquilibre entre une utilisation courante de ces ressources et une contribution directe plus rare."
+  },
+  {
+   "index": 25,
+   "unit": 11,
+   "kind": "section",
+   "num": "3.1",
+   "title": "Les ressources partagées comme matière de conception",
+   "head": "3. Partager avec et autour de Blender",
+   "first": true,
+   "left": "pages/p052.webp",
+   "right": "pages/p053.webp",
+   "obj": "addons",
+   "kicker": "Objet",
+   "cap_t": "Une boîte d’add-ons sur une pile de textures",
+   "cap": "Elle représente ce que la communauté produit et met à disposition autour du logiciel.",
+   "html": "<strong>Des ressources intégrées aux projets.</strong> Nous l’avons vu en partie 2 : nos créateurs construisent une partie de leurs scènes avec des ressources produites par d’autres. Théo utilise Poly Haven et BlenderKit pour ses textures et ses modèles, et plusieurs add-ons pour accélérer certaines étapes. Hugo achète des extensions. Corentin récupère les éléments secondaires d’une scène. Ces ressources ne sont pas un complément extérieur au projet : elles en deviennent une partie, au même titre que les éléments modélisés par le créateur.<br>    <strong>Une contribution surtout faite d’outils.</strong> La communauté de Blender contribue rarement au code du logiciel, mais beaucoup à ce qui l’entoure. Hugo en est convaincu :<br>    <em>« l’équipe ne pourrait jamais créer autant de plugins et d’outils sans la communauté. En interne, c’est impossible de développer autant de choses. »</em><br>— Hugo (Brago), artiste 3D freelance<br>    Pour un créateur, le logiciel utilisé au quotidien est donc un ensemble composé du cœur de Blender et des extensions choisies selon ses projets.<br>    <strong>Un rapport aux droits d’usage peu formalisé.</strong> Utiliser des ressources produites par d’autres suppose de savoir dans quelles conditions on peut les intégrer à un projet commercial. Hugo décrit une sorte d’« accord commun entre les utilisateurs » et rapporte l’argument de ses contacts : « Quand quelqu’un scanne un glacier en Antarctique et le met à disposition, tu ne vas pas partir en Antarctique pour scanner le même glacier. » Théo sait que les ressources de Poly Haven sont sous licence libre CC0, mais avoue qu’ailleurs, « je ne vérifie pas toujours suffisamment ». Pour un designer, cette question n’est pas secondaire : un asset dont la licence ne permet pas l’usage commercial peut poser problème au moment de la livraison à un client. La vérification des licences pourrait ainsi devenir une étape de méthode, au même titre que la définition des livrables.<br>    <strong>Question soulevée.</strong> Si les règles d’un commun sont, selon Ostrom, ce qui lui permet de durer, quelles règles encadrent réellement l’usage des ressources"
+  },
+  {
+   "index": 26,
+   "unit": 11,
+   "kind": "section",
+   "num": "3.1",
+   "title": "Les ressources partagées comme matière de conception",
+   "head": "3. Partager avec et autour de Blender",
+   "first": false,
+   "left": "pages/p054.webp",
+   "right": "pages/p055.webp",
+   "obj": "fig_texture_cc0",
+   "kicker": "Figure",
+   "cap_t": "Une texture de Poly Haven sous licence CC0, libérée pour tous grâce aux dons de la communauté",
+   "cap": "Une texture de pavés prête à poser sur une scène, sous licence CC0 : chacun peut l’utiliser, même pour un client.",
+   "html": "partagées autour de Blender, et modifient-elles la manière de concevoir une scène ?<br>    <strong>Nos hypothèses.</strong> Nous pensons que les bibliothèques d’assets conduisent les créateurs à hiérarchiser les éléments d’une scène : concevoir soi-même ce qui porte l’intention du projet, réutiliser le reste. Quant aux règles d’usage, elles reposeraient davantage sur des pratiques partagées et des accords implicites que sur une lecture systématique des licences, ce qui crée un risque juridique au moment de la livraison à un client."
+  },
+  {
+   "index": 27,
+   "unit": 12,
+   "kind": "section",
+   "num": "3.2",
+   "title": "Transmettre : les designers comme pédagogues",
+   "head": "3. Partager avec et autour de Blender",
+   "first": true,
+   "left": "pages/p056.webp",
+   "right": "pages/p057.webp",
+   "obj": "tutos_micro",
+   "kicker": "Objet",
+   "cap_t": "Une pile de tutos à côté d’un micro",
+   "cap": "Elle représente les créateurs qui, après avoir appris avec les tutoriels des autres, en produisent à leur tour.",
+   "html": "<strong>Des apprenants devenus transmetteurs.</strong> Plusieurs de nos interviewés transmettent aujourd’hui leurs savoirs. Wolfy a créé « une chaîne Youtube pour apprendre à un maximum de monde à utiliser Krita et Blender » et met des PDF gratuits à disposition. La vidéo de Hugo sur une maison isométrique « a un peu explosé », selon ses mots. Théo répond à des questions sur Discord et publie des décompositions de ses images sur X. On retrouve ici le dernier temps du parcours décrit par Lave et Wenger : après avoir appris à la périphérie de la communauté, ces créateurs en occupent maintenant le centre et forment à leur tour les nouveaux venus.<br>    <strong>Transmettre une méthode, pas seulement une technique.</strong> Ces formes de transmission partagent une caractéristique : elles montrent un projet en train de"
+  },
+  {
+   "index": 28,
+   "unit": 12,
+   "kind": "section",
+   "num": "3.2",
+   "title": "Transmettre : les designers comme pédagogues",
+   "head": "3. Partager avec et autour de Blender",
+   "first": false,
+   "left": "pages/p058.webp",
+   "right": "pages/p059.webp",
+   "obj": "fig_tuto_hugo",
+   "kicker": "Figure",
+   "cap_t": "Tutoriel débutant publié par Hugo (Brago) sur YouTube",
+   "cap": "Le tutoriel débutant de Hugo : une maison moderne réaliste, construite pas à pas dans Blender.",
+   "html": "se faire. Une décomposition (ou « breakdown ») présente les couches successives d’une image : la modélisation, les matériaux, l’éclairage, le rendu et la retouche. Un tutoriel suit un objet du début à la fin. En publiant ces contenus, les créateurs rendent visible leur méthode de conception, et pas uniquement le résultat final.<br>    <strong>Une contribution accessible aux artistes.</strong> Contribuer au code d’un logiciel suppose des compétences de développeur. Produire un tutoriel, répondre à une question ou publier une décomposition est en revanche à la portée d’un artiste. Ce type de contribution pourrait être une particularité des logiciels de création, dont les utilisateurs sont eux-mêmes des producteurs d’images et de vidéos.<br>    <strong>Une utilisation forte, une contribution plus rare.</strong> Les cinq"
+  },
+  {
+   "index": 29,
+   "unit": 12,
+   "kind": "section",
+   "num": "3.2",
+   "title": "Transmettre : les designers comme pédagogues",
+   "head": "3. Partager avec et autour de Blender",
+   "first": false,
+   "left": "pages/p060.webp",
+   "right": "pages/p061.webp",
+   "obj": "fig_contribution",
+   "kicker": "Figure",
+   "cap_t": "Schéma récapitulatif de la contribution à Blender des interviewés",
+   "cap": "Ce que chacun des cinq créateurs apporte à Blender et à sa communauté.",
+   "html": "utilisent Blender régulièrement ; la plupart contribuent peu directement à son développement ou à ses ressources partagées. Corentin décrit ainsi sa position :<br>    <em>« je suis un peu en mode full consommateur, que je participe pas à l’effort collectif »</em><br>— Corentin, motion designer et artiste 3D<br>    Théo n’a « jamais donné au Development Fund », même s’il achète des add-ons pour « rémunérer les gens qui les créent ».<br>    Un déséquilibre du même type s’observe dans d’autres projets. Julien Taquet, mainteneur du logiciel libre Paged.js, explique que son équipe, faute de temps, laisse les contributions extérieures sans réponse, « même les bonnes ». La contribution ne dépend donc pas seulement de la volonté des utilisateurs, mais aussi de la capacité d’un projet à la recevoir."
+  },
+  {
+   "index": 30,
+   "unit": 13,
+   "kind": "section",
+   "num": "3.3",
+   "title": "Partager ses fichiers de conception",
+   "head": "3. Partager avec et autour de Blender",
+   "first": true,
+   "left": "pages/p062.webp",
+   "right": "pages/p063.webp",
+   "obj": "tiroir",
+   "kicker": "Objet",
+   "cap_t": "Un tiroir rempli de fichiers .blend",
+   "cap": "Il représente ce que les créateurs gardent pour eux.",
+   "html": "<strong>Un précédent : les plans d’Enzo Mari.</strong> Des designers ont déjà partagé leurs plans pour que d’autres puissent reproduire, modifier ou fabriquer leurs créations. En 1974, Enzo Mari publie <em>Autoprogettazione ?</em> : dix-neuf plans de meubles à construire soi-même avec des planches et des clous, diffusés librement, face à la production industrielle de masse. Le designer y partage non pas un objet fini, mais le moyen de le refaire, de le comprendre et de l’adapter. Les assets, add-ons et fichiers .blend peuvent être rapprochés de ces plans : ils contiennent la structure d’une scène, ses matériaux, ses réglages, c’est-à-dire la méthode de conception elle-même.<br>    <strong>Des fichiers qui circulent peu.</strong> Nos créateurs en publient pourtant peu, pour des raisons différentes :<br>– <strong>les fichiers appartiennent aux clients</strong> : Théo ne partage pas ses fichiers clients ;<br>– <strong>les fichiers sont jugés imparfaits</strong> : Hugo garde ses modèles, qu’il ne juge pas assez propres : « on est un peu des bricoleurs » ;<br>– <strong>la crainte d’un usage détourné</strong> : Waterson hésite à publier les squelettes d’animation de ses personnages, par peur de les voir réutilisés pour des contenus pornographiques.<br>    Ces raisons relèvent de la pratique du design : la propriété des livrables fixée avec le client, l’image professionnelle du créateur, et la responsabilité vis-à-vis de ce que deviennent ses créations. Cette dernière rejoint la position de Victor Papanek, pour qui le designer porte une responsabilité sociale et morale sur les effets de ce qu’il conçoit : en publiant un fichier, le designer perd la maîtrise de ses usages.<br>    <strong>Une asymétrie entre savoirs et fichiers.</strong> Les créateurs transmettent volontiers leur méthode (tutos, décompositions, réponses), mais gardent les fichiers qui la contiennent. Les savoirs circulent ; les fichiers de conception circulent beaucoup moins.<br>    <strong>Question soulevée.</strong> Si la majorité des utilisateurs utilise le logiciel et ses ressources sans"
+  },
+  {
+   "index": 31,
+   "unit": 13,
+   "kind": "section",
+   "num": "3.3",
+   "title": "Partager ses fichiers de conception",
+   "head": "3. Partager avec et autour de Blender",
+   "first": false,
+   "left": "pages/p064.webp",
+   "right": "pages/p065.webp",
+   "obj": "tiroir",
+   "kicker": "Objet",
+   "cap_t": "Un tiroir rempli de fichiers .blend (suite)",
+   "cap": "Il représente ce que les créateurs gardent pour eux.",
+   "html": "y contribuer directement, comment le commun se maintient-il, et pourquoi les savoirs circulent-ils plus que les fichiers ?<br>    <strong>Nos hypothèses.</strong> Nous supposons qu’une minorité très active (développeurs, youtubeurs, créateurs d’add-ons) porte l’essentiel du commun, tandis que la majorité l’utilise, ce qui n’est pas forcément un problème : plus le public est large, plus le travail de cette minorité a de la valeur et de la visibilité. Cette contribution serait facilitée par le fait que produire des tutos ou des add-ons est à la portée des artistes, contrairement au code, ce qui serait une particularité des logiciels de création. Enfin, les savoirs circuleraient plus facilement que les fichiers parce que ces derniers engagent davantage le créateur : ils appartiennent souvent aux clients, ils exposent un travail jugé imparfait, et ils peuvent être détournés."
+  },
+  {
+   "index": 32,
+   "unit": 14,
+   "kind": "section",
+   "num": "3.4",
+   "title": "Faire remonter ses besoins vers l’outil",
+   "head": "3. Partager avec et autour de Blender",
+   "first": true,
+   "left": "pages/p066.webp",
+   "right": "pages/p067.webp",
+   "obj": "carnet",
+   "kicker": "Objet",
+   "cap_t": "Un carnet de demandes",
+   "cap": "Il représente ce que les créateurs voudraient voir changer dans leur outil.",
+   "html": "<strong>Right-Click Select, puis la catégorie « Ideas » : la boîte à idées de Blender.</strong> Les utilisateurs peuvent peser sur l’évolution du logiciel. Pendant dix ans, le site Right-Click Select, géré par la communauté et non par la fondation, a été le canal officiel des demandes de fonctionnalités. Son fonctionnement était simple : un utilisateur y publiait une proposition (une fonction qui manque, un outil à améliorer, une étape trop longue), souvent illustrée d’images ou de maquettes ; les autres utilisateurs la commentaient et votaient pour elle. Les développeurs consultaient ensuite le site pour repérer les demandes les plus populaires (Blender Developer Handbook). Corentin l’a constaté sur l’outil de duplication d’objets, amélioré après des demandes d’utilisateurs : « ils ont écouté un peu les doléances des gens de la communauté ». En octobre 2026, Right-Click Select a été fermé : le site est devenu une archive en lecture seule des 17 379 idées proposées par les utilisateurs, et les nouvelles demandes passent désormais par une catégorie « Ideas » sur le forum officiel des développeurs de Blender.<br>    Pour un designer, formuler une demande de fonctionnalité revient à décrire un besoin d’usage : une étape trop longue, un geste répété, une limite rencontrée en projet. C’est une forme de contribution à la conception de l’outil, même sans écrire de code.<br>    <strong>Être écouté ne veut pas dire décider.</strong> Valentin Chaput, intégrateur du logiciel libre Decidim, raconte que des demandes venues du terrain ont été refusées par l’équipe, au motif que « ce n’est pas notre vision de l’évolution du logiciel ». Les utilisateurs peuvent proposer ; l’équipe de développement arbitre.<br>    <strong>Contribuer en tant que designer reste difficile.</strong> Le designer graphique a signalé des bugs et traduit un tutoriel pour Penpot, mais ne sait pas toujours comment aider en tant que designer, car les communautés libres sont « souvent organisées autour des développeurs » (trad.). Les canaux de contribution existent, mais ils sont pensés d’abord pour le code.<br><br><h3>Vers la partie 4 : qui conçoit l’outil ?</h3><br>Cette partie a montré que les créateurs utilisent, enrichissent et transmettent ce"
+  },
+  {
+   "index": 33,
+   "unit": 14,
+   "kind": "section",
+   "num": "3.4",
+   "title": "Faire remonter ses besoins vers l’outil",
+   "head": "3. Partager avec et autour de Blender",
+   "first": false,
+   "left": "pages/p068.webp",
+   "right": "pages/p069.webp",
+   "obj": "fig_rcs",
+   "kicker": "Figure",
+   "cap_t": "Right-Click Select, puis la catégorie « Ideas »",
+   "cap": "L’archive fermée le 12 octobre 2026 après 17 379 idées, l’idée la plus votée (« Add more noise type nodes », 2019) et la catégorie « Ideas » du forum des développeurs, qui prend le relais.",
+   "html": "qui entoure Blender, mais qu’ils restent en marge des décisions sur le logiciel lui-même. Pour Ostrom, un commun dure lorsque ceux qui sont concernés par ses règles peuvent participer à leur définition. Appliquée à un logiciel de création, cette idée pose une question de design : les artistes, qui sont les premiers concernés par l’ergonomie et les fonctions de l’outil, ont-ils une place dans sa conception, ou seulement un droit de suggestion ? Le reproche fait aux logiciels libres d’être « moches » ou difficiles à prendre en main pourrait venir précisément de cette absence. À l’inverse, la réussite de Blender pourrait s’expliquer par une place inhabituelle donnée aux artistes dans son développement.<br>    <strong>Question soulevée.</strong> Les retours des créateurs suffisent-ils à faire d’eux des acteurs de la conception de l’outil, et la place donnée aux artistes explique-t-elle la différence entre Blender et d’autres logiciels libres de création ?<br>    <strong>Nos hypothèses.</strong> Nous pensons que les demandes de fonctionnalités font remonter des besoins d’usage réels, mais que la décision reste du côté des développeurs, comme le montre l’exemple de Decidim. Les designers manqueraient de canaux adaptés pour contribuer autrement que par le code, le signalement de bugs ou la traduction. Si Blender fait exception, ce serait parce qu’il a trouvé d’autres moyens d’associer les artistes à sa conception, au-delà de la simple suggestion. C’est ce que nous examinons dans la dernière partie."
+  },
+  {
+   "index": 34,
+   "unit": 15,
+   "kind": "part",
+   "num": "4",
+   "title": "Concevoir Blender",
+   "head": "4. Concevoir Blender",
+   "first": true,
+   "left": "pages/p070.webp",
+   "right": "pages/p071.webp",
+   "obj": "partie4",
+   "kicker": "Objet",
+   "cap_t": "Partie 4",
+   "cap": "Les trois premières parties montrent comment les designers créent avec Blender.",
+   "html": "<strong>Lien avec l’axe 2.</strong> Les trois premières parties montrent comment les designers créent avec Blender. Cette dernière partie regarde comment Blender a été conçu avec des designers et des artistes, et compare cette situation à celle d’autres logiciels libres de création. Elle revient ainsi au cliché de départ, le logiciel libre « gratuit mais bas de gamme », en se demandant ce que la place des designers dans le développement change à l’outil et à son image."
+  },
+  {
+   "index": 35,
+   "unit": 16,
+   "kind": "section",
+   "num": "4.1",
+   "title": "Les Open Movies : le projet comme cahier des charges",
+   "head": "4. Concevoir Blender",
+   "first": true,
+   "left": "pages/p072.webp",
+   "right": "pages/p073.webp",
+   "obj": "clap",
+   "kicker": "Objet",
+   "cap_t": "Un clap de cinéma",
+   "cap": "Il renvoie aux films produits par la fondation Blender pour faire évoluer son logiciel.",
+   "html": "<strong>Un logiciel issu d’un studio.</strong> Blender n’a pas toujours été libre. Créé par Ton Roosendaal au studio néerlandais NeoGeo, il est ensuite développé par la société NaN, qui revendique plus de 250 000 utilisateurs inscrits fin 2000. Quand NaN ferme en 2002, le développement s’arrête. La campagne « Free Blender » réunit alors 100 000 € en sept semaines pour racheter le code aux investisseurs, et Blender est publié sous licence libre GPL le 13 octobre 2002 (manuel Blender). Le logiciel est donc né dans un studio de création, pour répondre aux besoins de ses artistes, avant de devenir un commun.<br>    <strong>Les « Open Movies » (dès 2005).</strong> Pour <em>Elephants Dream</em>, la fondation réunit à Amsterdam six membres de sa communauté d’utilisateurs et de développeurs. Le film sert à tester Blender en conditions réelles, en faisant travailler ensemble ceux qui créent et ceux qui codent (Project Orange). Chaque nouveau film fait développer les fonctions qui lui manquent.<br>    <strong>Une méthode de conception de l’outil.</strong> On peut y lire une méthode de conception : un projet réel, mené par des artistes, tient lieu de cahier des charges pour le logiciel. Les besoins ne sont pas imaginés à l’avance par les développeurs ; ils apparaissent au cours de la production d’un film, quand une étape bloque ou prend trop de temps. Cette démarche se rapproche d’une conception centrée sur l’usage, dans laquelle l’outil est testé par ceux qui l’utiliseront, dans les conditions où ils l’utiliseront. Elle diffère du fonctionnement décrit par le designer graphique dans d’autres communautés libres, « souvent organisées autour des développeurs » (trad.). Dans les Open Movies, les artistes ne sont pas seulement consultés : ils produisent l’œuvre dont les besoins orientent le développement.<br>    <strong>Question soulevée.</strong> Associer des artistes à la production d’un film suffit-il à intégrer leurs besoins dans la conception du logiciel ?<br>    <strong>Nos hypothèses.</strong> Nous pensons que les Open Movies placent les artistes au même niveau que les développeurs, en faisant d’un projet de création le point de départ du développement, ce qui va plus loin qu’une simple boîte à idées comme"
+  },
+  {
+   "index": 36,
+   "unit": 16,
+   "kind": "section",
+   "num": "4.1",
+   "title": "Les Open Movies : le projet comme cahier des charges",
+   "head": "4. Concevoir Blender",
+   "first": false,
+   "left": "pages/p074.webp",
+   "right": "pages/p075.webp",
+   "obj": "fig_elephants",
+   "kicker": "Figure",
+   "cap_t": "Elephants Dream (2006), premier Open Movie de la fondation Blender (CC BY 2.5)",
+   "cap": "Un éléphant mécanique sur l’écran : le premier Open Movie, réalisé à Amsterdam par des artistes et des développeurs réunis.",
+   "html": "l’était Right-Click Select. Mais cette méthode suppose des moyens (une équipe réunie, du temps, un film à produire) dont tous les projets libres ne disposent pas, ce qui limiterait sa reproductibilité."
+  },
+  {
+   "index": 37,
+   "unit": 17,
+   "kind": "section",
+   "num": "4.2",
+   "title": "L’interface, l’ergonomie et le cliché « gratuit mais bas de gamme »",
+   "head": "4. Concevoir Blender",
+   "first": true,
+   "left": "pages/p076.webp",
+   "right": "pages/p077.webp",
+   "obj": "trophees",
+   "kicker": "Objet",
+   "cap_t": "Deux trophées",
+   "cap": "Ils renvoient à Flow, film d’animation réalisé avec Blender et récompensé du César puis de l’Oscar en 2025.",
+   "html": "<strong>Une image partagée, y compris par les utilisateurs.</strong> Le libre a longtemps été associé, dans les propos recueillis, à un outil perçu comme moins bon et accepté parce qu’il est gratuit. Wolfy s’en souvient :<br>    <em>« Lorsque j’ai commencé à les utiliser, je me défendais généralement en expliquant que si le logiciel avait ses lacunes, cela se compensait par le prix. »</em><br>— Wolfy d’Arkan, artiste technique et illustrateur<br>    Hugo voit encore Blender comme « une bonne porte d’entrée pour s’initier à la 3D », avant de se tourner éventuellement vers « un logiciel plus utilisé dans l’industrie professionnelle ». Théo a entendu ce discours « concernant d’autres milieux, notamment le studio ou le cinéma », mais juge que « cette image évolue ». Le designer graphique, qui n’utilise pas Blender, rencontre ce cliché dans sa pratique. Il a parfois l’impression de devoir justifier ses outils, « comme si utiliser du logiciel libre faisait moins professionnel » (trad.).<br>    <strong>Un cliché lié à l’ergonomie.</strong> Les acteurs du libre interrogés par la classe relient eux-mêmes ce cliché à une question de design. Pour Valentin Chaput, « l’un des reproches faits aux logiciels libres est qu’ils sont \"moches\" », car « les libristes s’intéressent avant tout à ce que le logiciel marche, pas à ce qu’il soit joli, attractif et très largement utilisé ». Il cite, parmi les raisons de ce reproche, le manque de designers et de développeurs front-end. Morgane Chevalier résume l’idée reçue par une formule : « il faut souffrir pour être libre ». Julien Taquet décrit le même problème pour un logiciel de retouche :<br>    <em>« Gimp, par exemple, qui est une super alternative à Photoshop, tu l’ouvres et tu pleures parce que tu ne comprends rien »</em><br>— Julien Taquet, designer et mainteneur de Paged.js<br>    Ces témoignages déplacent la question : le cliché ne porte pas seulement sur les fonctionnalités, mais sur l’expérience d’usage, c’est-à-dire sur le design de l’outil lui-même.<br>    <strong>Les étapes qui ont modifié l’image de Blender.</strong> Sa reconnaissance s’est"
+  },
+  {
+   "index": 38,
+   "unit": 17,
+   "kind": "section",
+   "num": "4.2",
+   "title": "L’interface, l’ergonomie et le cliché « gratuit mais bas de gamme »",
+   "head": "4. Concevoir Blender",
+   "first": false,
+   "left": "pages/p078.webp",
+   "right": "pages/p079.webp",
+   "obj": "fig_interface",
+   "kicker": "Figure",
+   "cap_t": "L’interface de Blender avant (2.79) et après (2.80) la refonte de 2019",
+   "cap": "À gauche, l’interface grise et chargée de la version 2.79 ; à droite, l’interface sombre et épurée de la 2.80.",
+   "html": "construite par étapes, dont plusieurs relèvent du design :<br>– <strong>Les Open Movies (dès 2005)</strong>, qui associent les artistes au développement (voir 4.1).<br>– <strong>La version 2.8 (juillet 2019).</strong> La refonte de l’interface fait entrer Blender dans la 3D grand public. Selon la documentation officielle, il est alors largement reconnu comme une alternative crédible aux logiciels payants (manuel Blender). Cette étape est une étape de design d’interface : le logiciel change moins dans ce qu’il permet de faire que dans la façon dont on y accède.<br>– <strong>La reconnaissance par le cinéma (2025-2026).</strong> <em>Flow</em>, du réalisateur letton Gints Zilbalodis, fait avec Blender par une petite équipe, remporte le César du meilleur film d’animation le 28 février 2025 (CNC), puis l’Oscar le 2 mars 2025 (Associated Press). En 2026 sortent <em>Le Vertige</em>, sur lequel a travaillé Waterson, et l’adhésion de Netflix Animation Studios au Development Fund.<br>    <strong>Ce que perçoivent nos interviewés.</strong> Pour Hugo, « Blender devient de plus en plus professionnel », au point qu’il devient difficile de « le séparer des autres logiciels ». Wolfy va plus loin :<br>    <em>Blender « prouve qu’un logiciel libre et même gratuit peut largement dépasser ses alternatives payantes, précisément par l’apport colossal que peut amener la communauté ».</em><br>— Wolfy d’Arkan, artiste technique et illustrateur<br>    Il relie même la baisse de popularité de Maya à son modèle : « la chute de popularité de Maya a beaucoup tenu à son caractère propriétaire ».<br>    <strong>Une reconnaissance encore partielle.</strong> Corentin, convaincu que Blender sera « la norme de marché » d’ici quinze ou vingt ans, estime qu’il n’est pas encore en tête en part de marché : la plupart des studios restent sur les logiciels historiques. Hugo le confirme pour le cinéma : les studios ont construit toute leur organisation autour de certains logiciels et « ne sont pas près de changer ». On retrouve ici, à l’échelle d’un studio, la dépendance aux habitudes observée chez Théo en partie 1.<br>    <strong>Question soulevée.</strong> Qu’est-ce qui a fait évoluer l’image de Blender : les fonctionnalités du logiciel, la place donnée aux artistes et au design de l’interface, ou la visibilité des projets réalisés avec lui ?<br>    <strong>Nos hypothèses.</strong> Nous pensons que les trois ont joué, mais dans un ordre précis. Les besoins des artistes ont été intégrés tôt au développement de Blender, ce qui contraste avec le reproche que Valentin Chaput rapporte à propos des « libristes ». La refonte de l’interface en 2019 a ensuite modifié l’expérience d’usage, et donc la"
+  },
+  {
+   "index": 39,
+   "unit": 17,
+   "kind": "section",
+   "num": "4.2",
+   "title": "L’interface, l’ergonomie et le cliché « gratuit mais bas de gamme »",
+   "head": "4. Concevoir Blender",
+   "first": false,
+   "left": "pages/p080.webp",
+   "right": "pages/p081.webp",
+   "obj": "fig_frise",
+   "kicker": "Figure",
+   "cap_t": "Frise chronologique de Blender",
+   "cap": "Les grandes étapes de Blender, de NeoGeo à Flow et au Vertige.",
+   "html": "perception du logiciel par les nouveaux utilisateurs. La reconnaissance aurait suivi, portée par le bouche-à-oreille et par des productions très visibles, des Open Movies à <em>Flow</em>. Cette reconnaissance resterait toutefois limitée : Blender serait aujourd’hui une référence pour les indépendants et les petites équipes, mais pas encore le standard des grands studios."
+  },
+  {
+   "index": 40,
+   "unit": 18,
+   "kind": "section",
+   "num": "4.3",
+   "title": "Une organisation qui permet aux artistes et aux développeurs de travailler ensemble",
+   "head": "4. Concevoir Blender",
+   "first": true,
+   "left": "pages/p082.webp",
+   "right": "pages/p083.webp",
+   "obj": "tirelire",
+   "kicker": "Objet",
+   "cap_t": "Une tirelire",
+   "cap": "Elle rappelle que la gratuité de l’outil repose sur des dons, qui financent le travail de ceux qui le conçoivent.",
+   "html": "Associer des artistes au développement, comme dans les Open Movies, suppose de pouvoir rémunérer des développeurs et de réunir des équipes. Cette sous-partie observe comment Blender finance ce travail, sans entrer dans le détail de son économie.<br>    <strong>Des dons réguliers.</strong> Corentin résume ce modèle à sa façon : « Ils vivent des dons ». La fondation crée en 2011 le Blender Development Fund, qui démarre avec 101 abonnés et 1 165 € par mois (code.blender.org, 2011). En 2018, la communauté finance en partie la version 2.8, celle de la refonte de l’interface : la campagne « Code Quest » réunit près de 100 000 $, un montant comparable à celui de 2002 (blender.org). En 2020, le fonds atteint 1 131 780 € sur l’année (BlenderNation).<br>    <strong>La place croissante des entreprises.</strong> En janvier 2026, Netflix Animation Studios rejoint le fonds au niveau le plus élevé, avec au moins 240 000 € par an, à côté d’Epic Games ou de Wacom (CG Channel). Wolfy l’a observé : « Nvidia, Apple et Epic Games, par exemple, soutiennent activement Blender », pour que leurs produits fonctionnent bien avec lui. L’économie autour du logiciel contribue aussi : la place de marché Superhive (ex-Blender Market) revendique plus de 700 000 $ reversés au fonds (Superhive). Les créateurs d’add-ons,"
+  },
+  {
+   "index": 41,
+   "unit": 18,
+   "kind": "section",
+   "num": "4.3",
+   "title": "Une organisation qui permet aux artistes et aux développeurs de travailler ensemble",
+   "head": "4. Concevoir Blender",
+   "first": false,
+   "left": "pages/p084.webp",
+   "right": "pages/p085.webp",
+   "obj": "fig_devfund",
+   "kicker": "Figure",
+   "cap_t": "Évolution du Development Fund de Blender entre 2011 et 2026",
+   "cap": "Le Development Fund : 1 165 € par mois en 2011, 1 131 780 € sur l’année 2020, puis l’arrivée de Netflix en 2026.",
+   "html": "dont nous avons vu le rôle en partie 3, participent ainsi indirectement au financement du logiciel.<br>    <strong>Une règle qui protège les choix de conception.</strong> Waterson, qui donne lui-même, explique ce système par la confiance :<br>    <em>« la communauté donne parce qu’elle a confiance. Quand il existe un climat de confiance, les gens peuvent donner de l’argent et, en échange, du temps est consacré au logiciel. »</em><br>— Waterson, animateur 3D<br>    La fondation protège cette confiance par une règle : les donateurs, même les plus gros, n’obtiennent aucun pouvoir de décision sur l’orientation du projet (Funding Policy). Dans les termes d’Ostrom, il s’agit d’une règle qui organise la ressource commune : elle garantit que les choix de conception de l’outil restent du côté de la fondation et de sa communauté, et non des financeurs. Hugo estime que ce modèle ne supporterait pas un passage au payant : « Le rendre payant détruirait tout ce qu’ils ont construit. »<br>    <strong>Un financement peu courant dans le libre.</strong> Julien Taquet le décrit ainsi : « personne ne paye pour le logiciel libre, sauf les utilisateurs finaux qui ont gagné un peu de thune », alors que « les grosses boîtes […] se servent du logiciel libre depuis toujours sans jamais rien payer ». Morgane Chevalier, designer"
+  },
+  {
+   "index": 42,
+   "unit": 18,
+   "kind": "section",
+   "num": "4.3",
+   "title": "Une organisation qui permet aux artistes et aux développeurs de travailler ensemble",
+   "head": "4. Concevoir Blender",
+   "first": false,
+   "left": "pages/p086.webp",
+   "right": "pages/p087.webp",
+   "obj": "fig_dons",
+   "kicker": "Figure",
+   "cap_t": "Résumé des dons faits à Blender en un mois",
+   "cap": "Les dons de particuliers et le soutien d’entreprises comme Netflix, Epic Games ou Wacom.",
+   "html": "au pôle open source de l’État (DINUM), observe que « beaucoup de gens, et notamment les boîtes, confondent logiciel libre et gratuité ». Arnaud Bridou montre une autre voie avec le commun Osuny : quand un client finance une fonction, elle profite à tous, car « en finançant l’agenda, tu finances l’agenda pour tout le monde ». Ce dernier exemple rejoint une logique de commande en design : un besoin exprimé par un client devient une fonction disponible pour l’ensemble des utilisateurs.<br>    <strong>Question soulevée.</strong> En finançant Blender, les grandes entreprises renforcent-elles l’outil, ou risquent-elles d’orienter sa conception ?<br>    <strong>Nos hypothèses.</strong> Nous pensons que les entreprises financent un outil qu’elles utilisent elles-mêmes en production, si bien que leur intérêt rejoint, pour l’instant, celui des utilisateurs individuels. La fondation garderait la main sur les choix de conception grâce à sa politique de financement et à l’équilibre entre des milliers de petits donateurs et quelques gros mécènes. Plus largement, ce qui distingue Blender d’autres projets libres tiendrait moins au comportement de ses utilisateurs qu’à l’existence d’une structure capable de transformer les dons en postes de développeurs salariés, travaillant avec des artistes."
+  },
+  {
+   "index": 43,
+   "unit": 19,
+   "kind": "section",
+   "num": "4.4",
+   "title": "Un modèle reproductible ? Comparaison avec d’autres logiciels libres de création",
+   "head": "4. Concevoir Blender",
+   "first": true,
+   "left": "pages/p088.webp",
+   "right": "pages/p089.webp",
+   "obj": "etagere",
+   "kicker": "Objet",
+   "cap_t": "Une étagère de logiciels libres",
+   "cap": "Elle rappelle que tous n’ont pas connu la même diffusion.",
+   "html": "<strong>Krita, un cas proche.</strong> Le logiciel libre de peinture numérique Krita suit en partie le chemin de Blender. Il s’est doté d’une fondation en 2012, puis en 2021 d’un fonds de développement bâti sur le code de celui de Blender. Ce fonds comptait alors 200 abonnés et réunissait environ 4 000 € par mois avec les dons ponctuels (krita.org). Wolfy l’a choisi en 2015, quand Photoshop est passé à l’abonnement : « Krita correspondait mieux à mes besoins que The Gimp ». On retrouve ici la combinaison observée en partie 1 : le refus de l’abonnement et un choix fondé sur l’adéquation de l’outil aux besoins du créateur.<br>    <strong>GIMP, Natron et d’autres projets.</strong> D’autres logiciels libres de création reposent davantage sur le bénévolat et connaissent des situations plus contrastées :<br>– <strong>GIMP</strong>, éditeur d’images libre, n’a publié sa version 3.0 qu’en mars 2025, au terme de sept ans de travail de bénévoles (LWN). Julien Taquet en souligne le problème d’ergonomie (voir 4.2). Le designer graphique l’a abandonné pour la retouche lourde, trop lente pour un travail commercial (trad.).<br>– <strong>Natron</strong>, logiciel libre de compositing, était soutenu par l’Inria de 2013 à 2018 avant de dépendre de sa communauté, qui cherche des développeurs (Natron sur GitHub). Wolfy y voit un cas d’école : « il s’agissait d’une alternative plutôt bien faite du logiciel Nuke, il était assez utile dans le milieu, mais le manque d’argent et de développeur l’a amené à stopper son développement ». Hugo, de son côté, utilise Nuke pour le compositing de sa scène Avatar (voir 2.2).<br>– <strong>Paged.js</strong>, outil libre de mise en page web, dispose lui aussi de peu de contributeurs : selon Julien Taquet, il « nécessiterait deux personnes à temps plein » pour être vraiment efficace.<br>– <strong>Inkscape</strong>, utilisé par le designer graphique, a posé un problème d’impression en couleurs CMJN : un imprimeur a refusé son PDF, et il a perdu « presque une journée entière » à refaire l’export (trad.). On retrouve ici la question des livrables observée en partie 2 avec Blender.<br>    <strong>La place des designers dans le projet.</strong> Un critère revient dans les cas étudiés :"
+  },
+  {
+   "index": 44,
+   "unit": 19,
+   "kind": "section",
+   "num": "4.4",
+   "title": "Un modèle reproductible ? Comparaison avec d’autres logiciels libres de création",
+   "head": "4. Concevoir Blender",
+   "first": false,
+   "left": "pages/p090.webp",
+   "right": "pages/p091.webp",
+   "obj": "tab_logiciels",
+   "kicker": "Tableau",
+   "cap_t": "Cinq logiciels libres de création comparés",
+   "cap": "Le tableau comparatif devient cinq socles : structure, financement, place des artistes et rythme des versions.",
+   "html": "la place faite aux designers. Chez Blender, les artistes participent au développement, par les Open Movies et par les demandes des utilisateurs. Ailleurs, le designer graphique décrit des communautés « souvent organisées autour des développeurs » (trad.), et Valentin Chaput relie le reproche d’esthétique fait aux logiciels libres au manque de designers et de développeurs front-end. Ce critère figure dans le tableau comparatif ci-dessus.<br>    <strong>Des limites observées pour Blender dans la pratique des designers.</strong> Le modèle communautaire a aussi des contreparties, qui touchent directement la conduite des projets :<br>– <strong>La compatibilité des extensions.</strong> Les extensions créées par les utilisateurs cessent parfois de fonctionner avec les mises à jour. Hugo l’a vécu : « Il suffit parfois d’une mise à jour du logiciel pour qu’un add-on qui n’a pas été mis à jour ne fonctionne plus. » Waterson a perdu du temps avec des extensions « pas compatibles avec notre version de Blender ». Théo s’est fixé une règle de méthode : « je ne change pas de version en plein milieu d’un projet ».<br>– <strong>Le travail à plusieurs.</strong> Blender ne permet pas de travailler à plusieurs en temps réel sur un même fichier, comme le regrettent Hugo et Corentin. Pour des équipes, comme le duo de Waterson, cela oblige à organiser le partage du travail autrement.<br>– <strong>Les tâches spécialisées.</strong> Selon Corentin, Blender est moins adapté que des outils spécialisés comme Houdini pour certaines tâches, telles que les simulations de feu ou de fluides.<br>    Ces limites rappellent que la dépendance logicielle ne disparaît pas avec un outil libre : elle se déplace vers les extensions, les versions et l’organisation du travail.<br>    <strong>Question soulevée.</strong> Quelles conditions faut-il réunir pour qu’un logiciel libre de création devienne une référence pour les designers ?<br>    <strong>Nos hypothèses.</strong> La comparaison suggère que la licence libre ne suffit pas. Il faudrait d’abord une structure stable : une fondation, des développeurs salariés et un financement régulier, là où GIMP, Natron ou Paged.js reposent surtout sur des bénévoles. Il faudrait ensuite associer des artistes et des designers au développement, et pas seulement des développeurs, comme Blender l’a fait avec les Open Movies et la refonte de son interface. Le contexte jouerait aussi : une offre concurrente payante, inaccessible à une partie du public, crée un besoin. Waterson le formule ainsi : un logiciel payant « peut être inaccessible à des lycéens, à des collégiens, à des personnes au chômage ou en situation précaire ». Enfin, des productions visibles transformeraient l’image du logiciel et attireraient à la fois de"
+  },
+  {
+   "index": 45,
+   "unit": 19,
+   "kind": "section",
+   "num": "4.4",
+   "title": "Un modèle reproductible ? Comparaison avec d’autres logiciels libres de création",
+   "head": "4. Concevoir Blender",
+   "first": false,
+   "left": "pages/p092.webp",
+   "right": "pages/p093.webp",
+   "obj": "etagere",
+   "kicker": "Objet",
+   "cap_t": "Une étagère de logiciels libres (suite)",
+   "cap": "Elle rappelle que tous n’ont pas connu la même diffusion.",
+   "html": "nouveaux utilisateurs et de nouveaux financeurs."
+  },
+  {
+   "index": 46,
+   "unit": 20,
+   "kind": "conclusion",
+   "num": "",
+   "title": "Conclusion",
+   "head": "Conclusion",
+   "first": true,
+   "left": "pages/p094.webp",
+   "right": "pages/p095.webp",
+   "obj": "miniatures",
+   "kicker": "Objet",
+   "cap_t": "Le parcours d’un créateur",
+   "cap": "Le portefeuille vide, le donut, les écrans, la boîte d’add-ons, le clap et les trophées racontent ensemble le parcours d’un créateur avec Blender.",
+   "html": "<h3>Ce que montre notre enquête</h3><br>Notre enquête suit le parcours de conception d’un créateur, du choix de son outil jusqu’à la conception de l’outil lui-même.<br>    <strong>Choisir Blender (partie 1).</strong> Les créateurs arrivent sur Blender parce qu’il est gratuit, mais aussi, avec l’expérience, parce qu’il leur évite la dépendance à un abonnement et leur laisse la maîtrise de leurs fichiers. Ils y restent parce qu’ils y trouvent une grande quantité de tutos, qui leur transmettent une première méthode de projet, du vide au rendu, en dehors de toute école.<br>    <strong>Concevoir avec Blender (partie 2).</strong> Ils apprennent en grande partie avec la communauté, qui reprend des méthodes de design (critique entre pairs, brief collectif). Ils intègrent ensuite Blender à des méthodes de projet (brief, références, direction artistique, production, livrables) et à des chaînes de production mêlant logiciels libres et payants. Les contraintes de temps, de matériel et de revenus orientent leurs choix de conception.<br>    <strong>Partager avec et autour de Blender (partie 3).</strong> Les ressources partagées (assets, add-ons, tutos) entrent dans leurs projets. Ils transmettent volontiers leurs savoirs et leurs méthodes, mais partagent peu leurs fichiers de conception. Leurs retours peuvent faire évoluer l’outil, sans qu’ils participent aux décisions.<br>    <strong>Concevoir Blender (partie 4).</strong> Blender se distingue des autres logiciels libres de création étudiés par la place donnée aux artistes dans son développement (Open Movies, refonte de l’interface), rendue possible par une organisation qui finance des développeurs tout en gardant la main sur les choix de conception.<br><br><h3>Une première modélisation des pratiques</h3><br>Le tableau ci-dessous met en regard les six créateurs interrogés. Nous le proposons comme une première matrice des pratiques de design observées avec des logiciels libres : projets cités, méthode de projet, outils, rapport à la dépendance logicielle et rapport à la communauté.<br>    Quatre lectures ressortent de cette matrice. La méthode de projet est plus structurée en commande (brief, références, direction artistique, livrables) que dans les projets personnels. Blender est toujours accompagné d’autres outils, libres"
+  },
+  {
+   "index": 47,
+   "unit": 20,
+   "kind": "conclusion",
+   "num": "",
+   "title": "Conclusion",
+   "head": "Conclusion",
+   "first": false,
+   "left": "pages/p096.webp",
+   "right": "pages/p097.webp",
+   "obj": "tab_modelisation",
+   "kicker": "Tableau",
+   "cap_t": "Première modélisation des pratiques",
+   "cap": "La matrice de la conclusion : projets, méthode, outils, dépendance logicielle et communauté, pour chaque créateur.",
+   "html": "ou payants, choisis selon les formats et la compatibilité. La dépendance logicielle est formulée par tous, mais à des degrés différents : du simple calcul de coût chez les créateurs récents à un choix de valeurs chez les plus expérimentés. Enfin, la contribution passe surtout par des savoirs (tutos, retours, signalements) plus que par du code ou des fichiers de conception.<br><br><h3>Réponse à notre problématique</h3><br>Nous nous demandions en quoi le choix de Blender transforme les méthodes des designers, et ce qui l’a rendu si populaire. Les créateurs s’approprient Blender par étapes : un essai rendu possible par la gratuité, un apprentissage collectif fondé sur les tutos et l’entraide, puis une pratique professionnelle hybride, dans laquelle Blender occupe le cœur de la production.<br>    Le choix de cet outil libre transforme leurs pratiques de design de plusieurs façons. Il retire la barrière financière de l’expérimentation et permet des projets personnels menés de bout en bout. Il laisse au créateur la maîtrise de ses fichiers, sans abonnement. Il l’amène aussi à intégrer de nouvelles étapes de méthode : définir les livrables et les formats en amont, hiérarchiser ce qu’il conçoit lui-même et ce qu’il réutilise, figer la version du logiciel pendant un projet.<br>    Dans nos données, la licence libre ne suffit pas à expliquer la popularité de Blender ni le fait qu’il se soit éloigné du cliché du libre « gratuit mais bas de gamme » : GIMP et Natron sont libres eux aussi. La différence semble tenir à la façon dont sa communauté et sa fondation l’ont organisé, financé, et surtout ouvert aux artistes, en les faisant travailler avec les développeurs. Comme le résume Waterson, « quand quelque chose est gratuit et bien, les gens en parlent ».<br>    Ce parcours repose sur des points de dépendance et reste incomplet. Il s’appuie sur une minorité de contributeurs, sur la confiance des donateurs et sur des entreprises dont le poids grandit. Il ne supprime ni la difficulté d’apprendre la 3D, ni la précarité du freelance, ni les limites techniques du logiciel. Et Blender reste, à ce jour, une référence pour les indépendants plus que le standard des grands studios.<br><br><h3>Ce que cela dit aux designers</h3><br>Nos interviewés formulent deux conseils qui dépassent le cas de Blender. Le premier concerne le rapport à l’outil : pour Théo, la recherche du logiciel idéal ne doit pas retarder la pratique elle-même, car c’est en produisant que l’on apprend."
+  },
+  {
+   "index": 48,
+   "unit": 20,
+   "kind": "conclusion",
+   "num": "",
+   "title": "Conclusion",
+   "head": "Conclusion",
+   "first": false,
+   "left": "pages/p098.webp",
+   "right": "pages/p099.webp",
+   "obj": "miniatures",
+   "kicker": "Objet",
+   "cap_t": "Le parcours d’un créateur (suite)",
+   "cap": "Le portefeuille vide, le donut, les écrans, la boîte d’add-ons, le clap et les trophées racontent ensemble le parcours d’un créateur avec Blender.",
+   "html": "Il le résume ainsi : « il ne faut pas passer six mois à chercher le logiciel parfait avant de créer sa première image ». Le second concerne la contribution : le designer graphique invite les designers à rejoindre les communautés libres, où ils ont « beaucoup à offrir », car « beaucoup d’outils open source ont besoin d’un meilleur design » (trad.).<br>    Le cas de Blender suggère que les designers peuvent jouer deux rôles vis-à-vis des logiciels libres : celui d’utilisateurs qui conçoivent avec l’outil, et celui de contributeurs qui participent à la conception de l’outil, par leurs retours, leurs tutos, leurs ressources ou leur travail sur l’interface. La place faite aux créateurs pourrait être l’un des facteurs d’évolution des autres logiciels libres de création.<br>    La responsabilité du designer face à ses outils n’est pas une question nouvelle : Victor Papanek invitait déjà à regarder le design sous l’angle de ses effets sociaux. Choisir un outil qui reste accessible, comme le rappelle Waterson à propos des « lycéens », des « collégiens » et des « personnes au chômage ou en situation précaire », et partager ses méthodes, comme le faisait Enzo Mari avec ses plans, en font partie.<br><br><h3>Pour aller plus loin</h3><br>Notre échantillon ne couvre ni les grands studios, ni les personnes qui ont cessé d’utiliser Blender. Une suite de l’enquête pourrait interroger un studio travaillant entièrement sous Blender, des utilisateurs qui l’ont quitté, et des créateurs travaillant sous Krita ou GIMP, pour tester nos hypothèses sur d’autres logiciels.<br>    Les ressources du cours indiquent aussi des terrains où le design se pratique avec des outils libres : le collectif Open Source Publishing (design graphique exclusivement sous logiciels libres), la fonderie Velvetyne (typographies libres) ou la « clinique design du logiciel libre » du forum du numérique ouvert. Nous ne les avons pas étudiés, mais ils permettraient de comparer des méthodes de design, et pas seulement des outils.<br>    Enfin, les objectifs du cours prévoient des tests d’outils libres protocolés et comparables : une suite possible serait de modéliser nous-mêmes une scène sous Blender et de documenter ce test (version du logiciel, temps passé, difficultés, ressources utilisées)."
+  },
+  {
+   "index": 49,
+   "unit": 21,
+   "kind": "biblio",
+   "num": "",
+   "title": "Bibliographie",
+   "head": "Bibliographie",
+   "first": true,
+   "left": "pages/p100.webp",
+   "right": "pages/p101.webp",
+   "obj": "livres",
+   "kicker": "Objet",
+   "cap_t": "Nos grilles de lecture",
+   "cap": "Illich, Ostrom, Mari et Papanek : les quatre ouvrages qui servent de repères à l’analyse.",
+   "html": "<h3>Entretiens menés par notre groupe (2026)</h3><br>– Corentin, motion designer et artiste 3D. Entretien en visioconférence, octobre 2026. Transcription et analyse : dossier Drive « Interview » et « Analyse ».<br>– Wolfy d’Arkan, artiste technique et illustrateur. Questionnaire écrit, novembre 2026. Dossier Drive « Interview ».<br>– Théo, freelance 3D. Entretien mené par Maximilien, 2026. Dossier Drive « Interview ».<br>– Hugo (Brago), artiste 3D freelance. Entretien mené par Emre, 2026. Transcription reformulée. Dossier Drive « Interview ».<br>– Waterson, animateur 3D. Entretien mené par Emre, 2026. Transcription éditée. Dossier Drive « Interview ».<br>– Designer graphique et UI (anonyme). Questionnaire écrit en anglais, novembre 2026. Dossier Drive « Interview ».<br><br><h3>Entretiens menés par d’autres groupes de la classe (document « SHS »)</h3><br>– Julien Taquet, designer et mainteneur de Paged.js.<br>– Morgane Chevalier, designer, pôle open source et communs numériques de la DINUM.<br>– Arnaud Bridou, doctorant, commun Osuny.<br>– Valentin Chaput, cofondateur d’Open Source Politique, intégrateur de Decidim.<br><br><h3>Observations en ligne (2 novembre 2026)</h3><br>– Discord officiel « Blender Community ».<br>– Blender Development Fund, page des dons.<br>– YouTube, recherche « tuto 3D ».<br><br><h3>Histoire et fonctionnement de Blender</h3><br>– Blender Foundation. Blender’s History. Manuel de Blender 4.2. https://docs.blender.org/manual/en/4.2/getting_started/about/history.html<br>– Blender Foundation. Blender’s History (version incluant la version 2.8). Manuel de Blender."
+  },
+  {
+   "index": 50,
+   "unit": 21,
+   "kind": "biblio",
+   "num": "",
+   "title": "Bibliographie",
+   "head": "Bibliographie",
+   "first": false,
+   "left": "pages/p102.webp",
+   "right": "pages/p103.webp",
+   "obj": "livres",
+   "kicker": "Objet",
+   "cap_t": "Nos grilles de lecture (suite)",
+   "cap": "Illich, Ostrom, Mari et Papanek : les quatre ouvrages qui servent de repères à l’analyse.",
+   "html": "https://docs.blender.org/manual/zh-hans/dev/getting_started/about/history.html<br>– Blender Foundation. Project Orange: Background. https://orange.blender.org/background/<br>– Roosendaal, Ton. Blender Development Fund &amp; fund-raisers. code.blender.org, août 2011. https://code.blender.org/2011/08/blender-development-fund-fund-raisers/<br>– Blender Foundation. Campaign 2018: Join the new Development Fund. Octobre 2018. https://blender.org/?p=60343<br>– Blender Foundation. Blender 2.8 Code Quest. 2018. https://www.blender.org/?p=59602<br>– BlenderNation. Blender Development Fund, projects for first half 2019. Janvier 2019. https://www.blendernation.com/2019/01/07/blender-development-fund-projects-for-first-half-2019/<br>– BlenderNation. The Blender Foundation Releases its 2020 Annual Report. Mai 2021. https://www.blendernation.com/2021/05/08/the-blender-foundation-releases-its-2020-annual-report/<br>– Blender Development Fund. Funding Policy. https://fund.blender.org/funding-policy/<br>– Blender Developer Handbook. User Feedback. https://developer.blender.org/docs/handbook/communication/user_feedback/<br>– Superhive (ex-Blender Market). Beyond Business as Usual: A New Name for Blender Market. https://blendermarket.com/posts/beyond-business-as-usual-a-new-name-for-blender-market<br>– Thacker, Jim. Netflix Animation Studios donates €240k/year to Blender dev fund. CG Channel, 28 janvier 2026. https://www.cgchannel.com/2026/01/netflix-donates-e240000year-to-the-blender-development-fund/<br>– Blender Artists. Weekend Challenge, catégorie du forum. https://blenderartists.org<br>– Right-Click Select. Archive en lecture seule des idées pour Blender, fermée le 12 octobre 2026. https://rightclickselect.com<br>– Blender Developer Forum. Catégorie « Ideas ». https://devtalk.blender.org<br>– Poly Haven. Bibliothèque de textures sous licence CC0. https://polyhaven.com<br>– Brago. « TUTO Débutant - Faire une maison moderne réaliste sur Blender ». YouTube<br>– Blender Foundation. Elephants Dream (2006), licence Creative Commons"
+  },
+  {
+   "index": 51,
+   "unit": 21,
+   "kind": "biblio",
+   "num": "",
+   "title": "Bibliographie",
+   "head": "Bibliographie",
+   "first": false,
+   "left": "pages/p104.webp",
+   "right": "pages/p105.webp",
+   "obj": "livres",
+   "kicker": "Objet",
+   "cap_t": "Nos grilles de lecture (suite)",
+   "cap": "Illich, Ostrom, Mari et Papanek : les quatre ouvrages qui servent de repères à l’analyse.",
+   "html": "Attribution 2.5. https://orange.blender.org<br><br><h3>Productions réalisées avec Blender</h3><br>– CNC. César 2025 : « Emilia Pérez » sacré à sept reprises. 3 mars 2025. https://www.cnc.fr/cinema/actualites/cesar-2025---emilia-perez--sacre-a-sept-reprises_2354319<br>– Associated Press. ‘Flow’ becomes first Latvian film to win Academy Award for animated feature. 3 mars 2025. https://www.news4jax.com/entertainment/2025/03/03/flow-becomes-first-latvian-film-to-win-academy-award-for-animated-feature/<br>– Creative Bloq. We got a bizarre Grand Theft Auto-inspired animated movie before GTA VI. 2026. https://www.creativebloq.com/entertainment/movies-tv-shows/we-got-a-bizarre-grand-theft-auto-inspired-animated-movie-before-gta-vi<br>– Sortir à Paris. Le Vertige : le film d’animation façon jeu vidéo de Dupieux. 2026. https://www.sortiraparis.com/loisirs/cinema/articles/346766-le-vertige-le-film-d-animation-facon-jeu-video-de-dupieux<br><br><h3>Logiciels propriétaires et prix</h3><br>– MacGeneration. Adobe abandonne la Creative Suite pour se concentrer sur le Creative Cloud. Mai 2013. https://www.macg.co/2013/05/adobe-abandonne-la-creative-suite-pour-se-concentrer-sur-le-creative-cloud-72584<br>– Autodesk. Autodesk Maya (prix pour l’Europe). Consulté en novembre 2026. https://autodesk.com/eu/products/maya<br>– SuperRenders Farm. What 3D software costs in 2026. Relevé du 6 octobre 2026. https://superrendersfarm.com/article/what-3d-software-costs-2026<br><br><h3>Autres logiciels libres de création</h3><br>– Krita Foundation. Join the new Development Fund! 2021. https://krita.org/en/posts/2021/join-the-new-development-fund/<br>– LWN.net. GIMP 3.0 released. Mars 2025. https://lwn.net/Articles/1014465<br>– Natron. Dépôt et présentation du projet. https://github.com/NatronGitHub/Natron<br><br><h3>Ouvrages, articles et émissions</h3><br>– BROCA, Sébastien et KAUFFMANN, Alexis. Le logiciel libre, nouvelle"
+  },
+  {
+   "index": 52,
+   "unit": 21,
+   "kind": "biblio",
+   "num": "",
+   "title": "Bibliographie",
+   "head": "Bibliographie",
+   "first": false,
+   "left": "pages/p106.webp",
+   "right": "pages/p107.webp",
+   "obj": "livres",
+   "kicker": "Objet",
+   "cap_t": "Nos grilles de lecture (suite)",
+   "cap": "Illich, Ostrom, Mari et Papanek : les quatre ouvrages qui servent de repères à l’analyse.",
+   "html": "révolution ? Émission « La Matinale », Le Mouv’, 2013. Transcription April. https://april.org/print/le-logiciel-libre-nouvelle-revolution-emission-la-matinale-du-mouv-intervenants-alexis-kauffmann-et<br>– CÉLÉRIER, Jean-Michaël. L’art numérique en mutation : le libre comme moteur de création et de durabilité. Société des arts technologiques (SAT), 2025. https://sat.qc.ca/fr/nouvelles/lart-numerique-en-mutation-le-libre-comme-moteur-de-creation-et-de-durabilite<br>– ILLICH, Ivan. <em>Une société sans école</em>. Seuil, 1971.<br>– ILLICH, Ivan. <em>La Convivialité</em>. Seuil, 1973.<br>– LAVE, Jean et WENGER, Etienne. <em>Situated Learning: Legitimate Peripheral Participation</em>. Cambridge University Press, 1991.<br>– MARI, Enzo. <em>Autoprogettazione ?</em>, 1974. Cité d’après la liste de ressources du cours.<br>– MICHEL, Alain. Les logiciels libres. AEFE, 2024. https://culture-et-outils-libres.forge.apps.education.fr/logiciels-libres.html<br>– OSTROM, Elinor. <em>Gouvernance des biens communs. Pour une nouvelle approche des ressources naturelles</em>. De Boeck, 2010 (édition originale 1990).<br>– PAPANEK, Victor. <em>Design pour un monde réel. Écologie humaine et changement social</em>. Mercure de France, 1974 (édition originale 1971).<br>– RANCIÈRE, Jacques. <em>Le Maître ignorant. Cinq leçons sur l’émancipation intellectuelle</em>. Fayard, 1987.<br>– WENGER, Etienne. <em>Communities of Practice: Learning, Meaning, and Identity</em>. Cambridge University Press, 1998.<br>– Design en commun, syllabus et liste de ressources du cours. CY École de design, 2026."
+  }
+ ]
+}

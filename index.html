@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le design avec Blender</title>
+<meta name="description" content="Créer avec les logiciels libres : enquête auprès de designers. Un livre en 3D dont on tourne soi-même les pages, et derrière lui les entretiens menés pour l’enquête.">
+<meta name="theme-color" content="#121211">
+<link rel="preload" href="fonts/Redaction-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=20261220e">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="scene" aria-label="Livre en 3D : cliquez sur une page pour la lire de près, glissez son bord pour la tourner"></canvas>
+
+<header class="barre barre-haut">
+  <div class="titre-site">
+    <h1 id="marque" class="marque">Le design<br>avec blender</h1>
+    <p id="sous-marque" class="sous-marque" hidden>Transcription</p>
+    <button id="btn-principal" class="lien petit" hidden>‹ Livre principal</button>
+  </div>
+</header>
+<div class="barre barre-haut barre-menu">
+  <div class="menu">
+    <button id="btn-contact" class="lien" aria-expanded="false" aria-controls="contact">Contact</button>
+    <button id="btn-sommaire" class="lien" aria-expanded="false" aria-controls="sommaire">Sommaire</button>
+  </div>
+</div>
+
+<nav class="barre barre-bas" aria-label="Navigation dans le livre">
+  <button id="btn-prec" class="lien">Page précédente</button>
+  <div class="centre">
+    <span id="folio" class="folio" aria-live="polite">Couverture</span>
+    <button id="btn-vue" class="lien fort" hidden>Revenir au livre</button>
+  </div>
+  <button id="btn-suiv" class="lien">Page suivante</button>
+</nav>
+
+<p id="aide" class="aide cachee">Cliquez sur la couverture ou glissez son bord pour ouvrir le livre</p>
+
+<aside id="sommaire" class="panneau" aria-labelledby="titre-sommaire" hidden>
+  <div class="panneau-tete">
+    <h2 id="titre-sommaire">Sommaire</h2>
+    <button class="lien fermer" data-fermer aria-label="Fermer le sommaire">Fermer</button>
+  </div>
+  <ol id="liste-sommaire"></ol>
+  <div id="bloc-livres" hidden>
+    <h3 class="sous-titre">Les livres de la rangée</h3>
+    <ul id="liste-livres" class="liste-livres"></ul>
+  </div>
+</aside>
+
+<aside id="contact" class="panneau" aria-labelledby="titre-contact" hidden>
+  <div class="panneau-tete">
+    <h2 id="titre-contact">Contact</h2>
+    <button class="lien fermer" data-fermer aria-label="Fermer le contact">Fermer</button>
+  </div>
+  <p class="chapeau">Projet « Design en commun », CY École de design, axe&nbsp;2.</p>
+  <!-- Contenu à compléter : coordonnées de chaque membre du groupe -->
+  <ul class="contacts">
+    <li><strong>César Balatier</strong><span>Coordonnées à venir</span></li>
+    <li><strong>Maximilien Wozniak</strong>
+      <a href="mailto:max.wozniak2005@gmail.com">max.wozniak2005@gmail.com</a>
+      <a href="tel:+33784351036">07&nbsp;84&nbsp;35&nbsp;10&nbsp;36</a></li>
+    <li><strong>Kaoutar Sahnoun</strong><span>Coordonnées à venir</span></li>
+    <li><strong>Fatma Ben Hadj Slama</strong><span>Coordonnées à venir</span></li>
+    <li><strong>Emre Kara</strong><span>Coordonnées à venir</span></li>
+  </ul>
+</aside>
+
+<div id="etiquette" class="etiquette" hidden></div>
+
+<div id="chargement" class="chargement">Chargement du livre…</div>
+
+<script type="module" src="js/main.js?v=20261220e"></script>
+</body>
+</html>
